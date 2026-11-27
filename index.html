@@ -1,0 +1,840 @@
+<!DOCTYPE html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07080A"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="KAGERO IQ"><meta name="application-name" content="KAGERO IQ"><meta name="format-detection" content="telephone=no">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAMAAABlApw1AAAAwFBMVEVPp/dQpvdOp/dRpfdSpPdUo/dUovdVofdYn/dXn/dWoPdZnvdbnfdZnfdcm/ddmvdemfdhl/djlPdlk/dnkfdokPdpj/dpjvdrjfdrjPdqjfdti/dvifduivdxh/d0hfdyhvd1hPd2g/d4gfd5f/d4gPd7fvd8ffd+fPd+e/d/eveAefeCePeDd/eBePeEdveFdfeGdPeHc/eGc/eIcveHcveJcfeKcPeMb/eMbveNbfeObPeQa/eRavePa/cHCAr4Q5qlAAACDUlEQVR42u3c2VLCQBBAURQUBRVF3IUERNlExF0Q8/9/Je/Sb1rljXeeqa4+FZLM9PSkkMFHQYAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAfkErBfW1orFUmljY7NcrlS2t6rV3Z2dvb1abX85DpajXq8fLkejcXR0fHJyfnp2dnHRbF5etlqtNE2SdrvT6VxdXXe73ZubXq/fHwyHo9Hd7Xg8mdxPp48Pz08vL6+vb2/vs9l8/vmxWAgQIECAAAECBAgQIECAAAECfhfw/bcxIIpOAUTBKVcgik35C4X5wwGYmzjKnwII4mIeo0FYzHsgiIp5kWVwQJg/BBDFHMIBmMlcEBEzGw0CYqbTUf4UQBAOs6CJ8qcAgmCYJWWUPxzAWdQH+WMAUf4UwOo4nLrQ6jCcwlaQPwawOgintJjlE8Ap7kb5UwCrRxsOaMMBCRyQwAEpHJCmXgHvgf/+FOID8C8y/lSCP5njT6dzsCLL8IAMvqjnl1X4hS1+aZFf3OWX1/kbHPwtJg4gFPTo26ycfeJQ0Ke3GnB6JULBgN5uw+kXym3HFgeAb/rjt12Gja+czt0ko/dOh4Ixvf2ec34gtyc4OAD8ISD+Maw/ehDOs5QCBAgQIECAAAECBAgQIEDAnwZkfvVYgAABAgQIECBAgAABAgQIECBAgAABAgQIECBAgAABPzK+AE2lWoB/cWOdAAAAAElFTkSuQmCC"><link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAMAAABlApw1AAAAwFBMVEVPp/dQpvdOp/dRpfdSpPdUo/dUovdVofdYn/dXn/dWoPdZnvdbnfdZnfdcm/ddmvdemfdhl/djlPdlk/dnkfdokPdpj/dpjvdrjfdrjPdqjfdti/dvifduivdxh/d0hfdyhvd1hPd2g/d4gfd5f/d4gPd7fvd8ffd+fPd+e/d/eveAefeCePeDd/eBePeEdveFdfeGdPeHc/eGc/eIcveHcveJcfeKcPeMb/eMbveNbfeObPeQa/eRavePa/cHCAr4Q5qlAAACDUlEQVR42u3c2VLCQBBAURQUBRVF3IUERNlExF0Q8/9/Je/Sb1rljXeeqa4+FZLM9PSkkMFHQYAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAfkErBfW1orFUmljY7NcrlS2t6rV3Z2dvb1abX85DpajXq8fLkejcXR0fHJyfnp2dnHRbF5etlqtNE2SdrvT6VxdXXe73ZubXq/fHwyHo9Hd7Xg8mdxPp48Pz08vL6+vb2/vs9l8/vmxWAgQIECAAAECBAgQIECAAAECfhfw/bcxIIpOAUTBKVcgik35C4X5wwGYmzjKnwII4mIeo0FYzHsgiIp5kWVwQJg/BBDFHMIBmMlcEBEzGw0CYqbTUf4UQBAOs6CJ8qcAgmCYJWWUPxzAWdQH+WMAUf4UwOo4nLrQ6jCcwlaQPwawOgintJjlE8Ap7kb5UwCrRxsOaMMBCRyQwAEpHJCmXgHvgf/+FOID8C8y/lSCP5njT6dzsCLL8IAMvqjnl1X4hS1+aZFf3OWX1/kbHPwtJg4gFPTo26ycfeJQ0Ke3GnB6JULBgN5uw+kXym3HFgeAb/rjt12Gja+czt0ko/dOh4Ixvf2ec34gtyc4OAD8ISD+Maw/ehDOs5QCBAgQIECAAAECBAgQIEDAnwZkfvVYgAABAgQIECBAgAABAgQIECBAgAABAgQIECBAgAABPzK+AE2lWoB/cWOdAAAAAElFTkSuQmCC">
+<link rel="manifest" id="mf" href="data:application/manifest+json,%7B%22name%22%3A%22dev.KAGERO%20%E2%80%94%20IQ%20TEST%22%2C%22short_name%22%3A%22KAGERO%20IQ%22%2C%22display%22%3A%22standalone%22%2C%22orientation%22%3A%22portrait%22%2C%22lang%22%3A%22uk%22%2C%22background_color%22%3A%22%2307080A%22%2C%22theme_color%22%3A%22%2307080A%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage/png%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAAMAAAADACAMAAABlApw1AAAAwFBMVEVPp/dQpvdOp/dRpfdSpPdUo/dUovdVofdYn/dXn/dWoPdZnvdbnfdZnfdcm/ddmvdemfdhl/djlPdlk/dnkfdokPdpj/dpjvdrjfdrjPdqjfdti/dvifduivdxh/d0hfdyhvd1hPd2g/d4gfd5f/d4gPd7fvd8ffd%2BfPd%2Be/d/eveAefeCePeDd/eBePeEdveFdfeGdPeHc/eGc/eIcveHcveJcfeKcPeMb/eMbveNbfeObPeQa/eRavePa/cHCAr4Q5qlAAACDUlEQVR42u3c2VLCQBBAURQUBRVF3IUERNlExF0Q8/9/Je/Sb1rljXeeqa4%2BFZLM9PSkkMFHQYAAAQIECBAgQIAAAQIECBAgQIAAAQIECBAgQIAAAfkErBfW1orFUmljY7NcrlS2t6rV3Z2dvb1abX85DpajXq8fLkejcXR0fHJyfnp2dnHRbF5etlqtNE2SdrvT6VxdXXe73ZubXq/fHwyHo9Hd7Xg8mdxPp48Pz08vL6%2Bvb2/vs9l8/vmxWAgQIECAAAECBAgQIECAAAECfhfw/bcxIIpOAUTBKVcgik35C4X5wwGYmzjKnwII4mIeo0FYzHsgiIp5kWVwQJg/BBDFHMIBmMlcEBEzGw0CYqbTUf4UQBAOs6CJ8qcAgmCYJWWUPxzAWdQH%2BWMAUf4UwOo4nLrQ6jCcwlaQPwawOgintJjlE8Ap7kb5UwCrRxsOaMMBCRyQwAEpHJCmXgHvgf/%2BFOID8C8y/lSCP5njT6dzsCLL8IAMvqjnl1X4hS1%2BaZFf3OWX1/kbHPwtJg4gFPTo26ycfeJQ0Ke3GnB6JULBgN5uw%2BkXym3HFgeAb/rjt12Gja%2Bczt0ko/dOh4Ixvf2ec34gtyc4OAD8ISD%2BMaw/ehDOs5QCBAgQIECAAAECBAgQIEDAnwZkfvVYgAABAgQIECBAgAABAgQIECBAgAABAgQIECBAgAABPzK%2BAE2lWoB/cWOdAAAAAElFTkSuQmCC%22%2C%22sizes%22%3A%22192x192%22%2C%22type%22%3A%22image/png%22%7D%2C%7B%22src%22%3A%22data%3Aimage/png%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAMAAADDpiTIAAAAwFBMVEVOqPdPp/dQpvdRpfdSpPdQpfdTo/dUovdVofdXn/dWoPdYnvdZnfdbnPdcm/danPddmvdcmvdfmPdilvdkk/dmkfdoj/dnkPdqjvdrjfdpjvdsjPdti/drjPdvifduivdxh/dzhvd1hPd3gfd5gPd6fvd5f/d8ffd9fPd%2Be/d/eveAefeBePeDd/eDdveCd/eFdfeGdPeHc/eFdPeIcveJcfeLb/eKcPeMbveNbfeObPeQa/eQavePa/eRafcHCAqWgZHTAAAHR0lEQVR42u3d6VJUVxiFYTOPxDg2UUROY8xoCDHz1Pd/V/YmQsWf4duVcp3veW8AD%2BspC%2BjuvW/s1LobvgUACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABAAAvgUACAABIAAEgAAQAAJAAAgAASAABIAAEACFr/PG6M3RO2/te3v07ui9fe%2BPPtz3wUUfjT4e3bx5cHDwyejWrU9fdvuqO5fdfaV7F202m/v/9ODB4eHhZ6NHD/cdjR6Pjkcnly1Xba86verJ6Onnl30x%2BnL01b6vR9%2BMvh2dnZ09e/bd6PvR8%2Bfn5%2Bc/jH4c/TT6ZfTz6Nd9v41%2BH/21748/R38DAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMD/DeA/ftU5AIqPDkA4gOr%2BAGQDKO8PQDSA%2Bv4ANAbgh8B0ALWn9ltAOoDi/gCEA6juD0A2gPL%2BAEQDqO8PQDKAHQCtARQf2GsBvQF4MSgdQO1xvRqYDqC4PwDhAKr7A5ANoPas3hCSDqC4PwDhAKr7A9AZgPcExgMo7w9ANIDSY3pXcDyA2v4ApAMo7g9AOIDq/gBkAyjvD0A0gNIT%2BmhYbwA%2BG5gPYAdAawDF/QEIB1DdH4BsAOX9AYgGUHo4B0TEA6jtD0BrAI6IyQdQ3B%2BAcACVB3NIVD6A0v4AxAOo7Q9AOoDi/gCEA6juD0BfAE4KXQGAyv4A5AMo7Q9APIDa/gCkAyjuD0A4gMLjOC5%2BBQB2ALQGUNofgNYA3BiyAgC1/QFIB1DcH4BwANX9AcgGUN4fgGgA9f0BSAYwYX8AegJwceQaAFz/IdwcugYAhf0BWAGAyv4A5AMo7Q9APIDa/gCkA7j%2Bv9/18WsAUNgfgNYATgFYA4AdAK0BlPYHIB5AbX8A0gEU9wcgHEB1fwCyAZT3B6ApgFMA1gCgvj8AyQCu/a/eArAGANffH4A1ACjsD8AKAFT2ByAfQGl/AOIB1PYHoC2ALQCrAFDcH4BwANX9AegJYAsAAAD0BbAA0BrAAkBrAAsArQEsALQGsADQGsACQGsACwCtASwAtAawAOB/AAD8DACA3wIAAAAAfwgCwJ%2BCAfBiEABeDgbAG0IAAAAA7wkEwNvCAegAwAdDugPw0bDuAHw4tDsAHw8HAIDWAJwQ0h2AM4K6A3BKWHcAzgnsDsBJoV2PiAGg/SlhDosGwHHxrQ%2BKdGFE96NiXRnT/bBol0Z1Py4egO4XRrg3sPuVMW4ObX9rmMujAXB9fOuLI18GQNurY/8lAICWl0cD0P36%2BCsBACQDmCAAgGgAdQEA9AawAyAbQF0AANkAHgHQHMDDWQIACAUwSwAAqQAmCQAgFsAcAQDkAjiaIQCAxgB2AGQDOAKgOYAJAgCIBlAXAEA2gLIAAMIBPJ4hAIBgADMEAAAAALEAJggAIBpAXQAA2QDKAgAIB3A8QwAAwQBmCAAgGcAEAQBEAzgGAICaAACyAZQFABAO4GSCAACSAUwQAEA0gLoAALIBnADQHEBVAADNAewACAcwQwAAyQAmCAAgGkBdAADZAMoCAAgHsADQHMAMAQA0BrADIBzABAEARAOoCwAgG0BZAADhABYAmgOYIQCAZAATBAAQDaAuAIDWAHYAhAMoCwAgHMAWgOYA6gIAyAZQFgBAOICqAADSAZQFANAbwA6AcABTBAAQDGALQHMAEwQAEA2gLgCAbABlAQCEAzgtPjYA6QBmCAAAAABiAUwQAEA0gLoAALIBlAUAMA/A6PZVdy67%2B0r3LtpsNvfnALjoyeip28MBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAeC0B6DUNAAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAAIAAEgAAQAAJAAAgAASAABIAAEAACQKvsBSGjEBwwm0PYAAAAAElFTkSuQmCC%22%2C%22sizes%22%3A%22512x512%22%2C%22type%22%3A%22image/png%22%7D%5D%7D">
+<title>IQ TEST — dev.KAGERO</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07080A;--tx:#F8FAFC;--mu:#94A3B8;--ac:#38BDF8;--in:#818CF8;--gl:rgba(255,255,255,.03);--pn:rgba(18,22,29,.65);--bd:rgba(255,255,255,.1)}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%}
+body{background:radial-gradient(900px 500px at 15% -10%,rgba(56,189,248,.12),transparent),radial-gradient(800px 500px at 100% 100%,rgba(129,140,248,.1),transparent),linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px) 0 0/32px 32px,linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px) 0 0/32px 32px,var(--bg);color:var(--tx);font:16px/1.5 Inter,system-ui,sans-serif;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+#bar{position:fixed;top:0;left:0;right:0;height:3px;background:rgba(255,255,255,.06);z-index:9}#bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--ac),var(--in));box-shadow:0 0 12px var(--ac);transition:width .4s}
+main{max-width:760px;margin:0 auto;padding:28px 16px 60px}
+.hd{display:flex;justify-content:space-between;font:500 13px 'JetBrains Mono',monospace;color:var(--mu);letter-spacing:.08em;margin-bottom:14px}
+.card{background:var(--pn);border:1px solid var(--bd);border-radius:20px;padding:26px;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.card.mem{text-align:center;border-color:rgba(129,140,248,.5);background:linear-gradient(160deg,rgba(129,140,248,.14),rgba(18,22,29,.55) 55%,rgba(56,189,248,.1));backdrop-filter:blur(28px) saturate(1.4);-webkit-backdrop-filter:blur(28px) saturate(1.4);box-shadow:0 0 70px rgba(129,140,248,.28),0 20px 60px rgba(0,0,0,.5)}
+h1,h2{font-family:'Space Grotesk',sans-serif;margin:0 0 12px}.mem h2{letter-spacing:.12em;color:var(--ac)}.mu{color:var(--mu);font-size:14px}
+.q{font:600 20px/1.4 'Space Grotesk',sans-serif;margin-bottom:18px}
+.vis{display:flex;justify-content:center;gap:24px;margin:0 auto 20px;padding:14px;background:var(--gl);border:1px solid var(--bd);border-radius:14px}
+.vis svg{max-width:100%;max-height:320px;height:auto;width:100%}.vis.duo{flex-wrap:wrap}.vis.duo svg{width:130px}.vis.duo div{text-align:center;font:12px 'JetBrains Mono';color:var(--mu)}
+.fr{fill:rgba(255,255,255,.02);stroke:rgba(255,255,255,.12)}.qm{fill:var(--ac);font:700 48px 'Space Grotesk';text-anchor:middle}
+.og{display:grid;grid-template-columns:1fr 1fr;gap:12px}.og.g svg{width:100%;height:96px}
+.opt,.btn{background:var(--gl);border:1px solid var(--bd);color:var(--tx);border-radius:14px;padding:14px;font:inherit;cursor:pointer;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);transition:.2s}
+.opt:hover,.btn:hover:not(:disabled){border-color:rgba(56,189,248,.6);transform:translateY(-2px);background:rgba(56,189,248,.06)}
+.opt.sel{border-color:var(--ac);box-shadow:0 0 0 1px var(--ac),0 0 22px rgba(56,189,248,.35);background:rgba(56,189,248,.1)}
+.og.y .opt{padding:26px;font:700 22px 'Space Grotesk';letter-spacing:.2em}
+input{width:100%;background:#03050a;border:1px solid var(--bd);color:var(--ac);font:700 26px 'JetBrains Mono';padding:16px;border-radius:12px;outline:0}input:focus{border-color:var(--ac);box-shadow:0 0 18px rgba(56,189,248,.3)}
+.stp{display:flex;flex-wrap:wrap;gap:6px 26px;justify-content:center;font:700 28px 'Space Grotesk'}
+.cd{text-align:center;font:700 56px 'JetBrains Mono';color:var(--ac)}
+.ft{display:flex;justify-content:flex-end;margin-top:18px}.btn{padding:14px 30px;font-weight:600;border-color:var(--in)}.btn:disabled{opacity:.35;cursor:not-allowed}
+.cap{display:inline-block;padding:18px 54px;border:1px solid var(--bd);border-radius:999px;background:var(--gl);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 0 40px rgba(56,189,248,.2)}.cap b{font:700 72px 'JetBrains Mono';color:var(--ac)}
+.pb{height:8px;background:rgba(255,255,255,.07);border-radius:9px;overflow:hidden;margin:6px 0 4px}.pb i{display:block;height:100%;background:linear-gradient(90deg,var(--ac),var(--in))}
+.sr{margin:16px 0}.sr span{font:13px 'JetBrains Mono';color:var(--mu)}
+details{border:1px solid var(--bd);border-radius:12px;margin:8px 0;background:var(--gl)}summary{padding:10px 14px;cursor:pointer;font-size:14px}
+details.ok{border-color:rgba(16,185,129,.5);background:rgba(16,185,129,.07)}details.bad{border-color:rgba(225,29,72,.55);background:rgba(225,29,72,.08)}
+.bd{padding:0 14px 14px;font-size:14px;color:var(--mu)}.bd .vis{padding:8px}.bd svg{max-height:200px}.mini svg{width:70px;height:70px;vertical-align:middle}.bd b{color:var(--tx)}
+
+.qb{background:rgba(255,255,255,.015);border:1px solid var(--bd);border-radius:16px;padding:18px 16px 6px}.qb .vis{background:rgba(255,255,255,.02)}
+.dv{display:flex;align-items:center;gap:12px;margin:30px 0 16px;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.18em;color:var(--ac)}
+.dv:before,.dv:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(56,189,248,.6))}.dv:after{background:linear-gradient(90deg,rgba(56,189,248,.6),transparent)}
+.dv span{text-shadow:0 0 12px rgba(56,189,248,.6)}
+.opt{position:relative;display:flex;align-items:center;gap:12px;text-align:left;background:rgba(129,140,248,.09);border-color:rgba(129,140,248,.28)}
+.bg{flex:none;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:9px;background:rgba(56,189,248,.14);border:1px solid rgba(56,189,248,.5);color:var(--ac);font:700 14px 'JetBrains Mono',monospace}
+.opt.sel .bg{background:var(--ac);color:#03111c}
+.og.g .opt{flex-direction:column;justify-content:center;padding:26px 8px 8px}.og.g .bg{position:absolute;top:6px;left:6px;width:26px;height:26px}
+.og.y .opt{justify-content:center}.og.y .bg{position:absolute;left:14px}
+.opt .ot{flex:1}.og.g .opt .ot{width:100%}
+.gd{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:8px;margin-top:8px}
+.tl{padding:10px 0;border-radius:10px;font:700 14px 'JetBrains Mono',monospace;color:var(--tx);cursor:pointer;border:1px solid;transition:.2s}
+.tl.ok{background:rgba(16,185,129,.1);border-color:rgba(16,185,129,.5)}.tl.bad{background:rgba(225,29,72,.12);border-color:rgba(225,29,72,.6)}.tl:hover{transform:translateY(-2px);box-shadow:0 0 16px rgba(56,189,248,.35)}
+.md{position:fixed;inset:0;z-index:20;display:flex;align-items:center;justify-content:center;padding:calc(16px + env(safe-area-inset-top,0px)) 14px calc(16px + env(safe-area-inset-bottom,0px));background:rgba(3,5,10,.6);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);animation:fi .2s}
+@keyframes fi{from{opacity:0}to{opacity:1}}
+.mc{width:100%;max-width:640px;max-height:100%;overflow:auto;background:rgba(18,22,29,.92);border:1px solid var(--bd);border-radius:20px;padding:20px;box-shadow:0 20px 80px rgba(0,0,0,.6)}
+.mh{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;font:700 12px 'JetBrains Mono',monospace;color:var(--mu);letter-spacing:.08em}
+.x{background:var(--gl);border:1px solid var(--bd);color:var(--tx);border-radius:10px;width:36px;height:36px;cursor:pointer;font-size:16px}
+.ao{position:relative;display:flex;align-items:center;gap:12px;padding:12px;border-radius:14px;border:1px solid var(--bd);background:var(--gl);margin-bottom:0}
+.ao.ok{border-color:rgba(16,185,129,.7);background:rgba(16,185,129,.12)}.ao.ok .bg{background:#10b981;border-color:#10b981;color:#03140d}
+.ao.bad{border-color:rgba(225,29,72,.75);background:rgba(225,29,72,.13)}.ao.bad .bg{background:#e11d48;border-color:#e11d48;color:#fff}
+.ao em{font:600 11px 'JetBrains Mono',monospace;font-style:normal;color:var(--tx);opacity:.85}
+.og.g .ao{flex-direction:column;padding:26px 8px 8px}.og.g .ao .bg{position:absolute;top:6px;left:6px;width:26px;height:26px}.og.g .ao svg{width:100%;height:96px}
+.mc .og{margin-bottom:6px}.mc .ao+.ao{margin-top:8px}
+.ex{margin-top:16px;padding:14px;border-radius:14px;border:1px solid rgba(56,189,248,.35);background:rgba(56,189,248,.06);font-size:14px}.ex p{margin:6px 0 0;color:var(--mu)}
+.mn{display:flex;justify-content:space-between;margin-top:14px}.mn .btn{padding:10px 24px}
+@media(max-width:520px){.dv{margin-top:34px}.qb{padding:14px 12px 4px}}
+
+body{overflow-x:hidden}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.09;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.amb{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.amb i{position:absolute;border-radius:50%;filter:blur(90px);will-change:transform,opacity}
+.amb i:nth-child(1){width:560px;height:560px;left:-160px;top:-120px;background:rgba(56,189,248,.20);animation:dr1 26s ease-in-out infinite alternate,pl 9s ease-in-out infinite}
+.amb i:nth-child(2){width:620px;height:620px;right:-200px;top:22%;background:rgba(99,102,241,.22);animation:dr2 32s ease-in-out infinite alternate,pl 11s ease-in-out infinite -3s}
+.amb i:nth-child(3){width:460px;height:460px;left:18%;bottom:-200px;background:rgba(56,189,248,.12);animation:dr3 29s ease-in-out infinite alternate,pl 13s ease-in-out infinite -6s}
+@keyframes dr1{to{transform:translate(180px,140px) scale(1.15)}}@keyframes dr2{to{transform:translate(-200px,-120px) scale(1.1)}}@keyframes dr3{to{transform:translate(160px,-150px) scale(1.2)}}
+@keyframes pl{0%,100%{opacity:.65}50%{opacity:1}}
+main{position:relative;z-index:1}#bar{z-index:9}
+.rise{opacity:0;animation:up .95s cubic-bezier(.16,1,.3,1) both;animation-delay:calc(var(--i,0)*.11s + .1s)}
+@keyframes up{from{opacity:0;transform:translateY(26px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+.land{transition:opacity .5s ease,transform .5s ease,filter .5s ease}#ftw{transition:opacity .4s ease}
+.land.out,#ftw.out{opacity:0;transform:translateY(-8px) scale(.985);filter:blur(8px);pointer-events:none}
+.fadein{animation:fi .7s ease both}
+.hero{text-align:center;padding:34px 0 26px}
+.cap2{display:inline-flex;align-items:center;gap:9px;padding:7px 16px;border-radius:999px;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.14em;color:#BAE6FD;background:rgba(56,189,248,.07);border:1px solid rgba(56,189,248,.35);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 0 22px rgba(56,189,248,.22),inset 0 0 12px rgba(56,189,248,.08)}
+.cap2 u{width:7px;height:7px;border-radius:50%;background:var(--ac);box-shadow:0 0 10px var(--ac);animation:pl 2.4s ease-in-out infinite}
+.ttl{margin:22px 0 14px;font:700 clamp(58px,15vw,112px)/.95 'Space Grotesk',sans-serif;letter-spacing:.05em;background:linear-gradient(180deg,#fff 18%,#cbd5e1 62%,#8794a8);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 28px rgba(56,189,248,.22))}
+.sub{max-width:560px;margin:0 auto;color:var(--mu);font-size:16px}.sub b{color:var(--tx);font-weight:600}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin:8px 0 22px}
+.bc{grid-column:span 3;position:relative;overflow:hidden;padding:20px;border-radius:20px;background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(18,22,29,.55));border:1px solid var(--bd);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 16px 50px rgba(0,0,0,.35);transition:transform .35s cubic-bezier(.16,1,.3,1),border-color .3s,box-shadow .3s}
+.bc:hover{transform:translateY(-4px);border-color:rgba(56,189,248,.45);box-shadow:0 18px 60px rgba(0,0,0,.45),0 0 30px rgba(56,189,248,.14)}
+.bc.w{grid-column:span 6}.bc:before{content:"";position:absolute;top:-60px;right:-60px;width:160px;height:160px;border-radius:50%;background:radial-gradient(circle,rgba(99,102,241,.3),transparent 70%)}
+.bc .n{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.14em;color:var(--ac)}.bc h3{margin:8px 0 6px;font:700 17px 'Space Grotesk',sans-serif;letter-spacing:.02em}.bc p{margin:0;color:var(--mu);font-size:14px}
+.tg{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.tg span.hot{color:#E0F2FE;border-color:rgba(56,189,248,.6);background:rgba(56,189,248,.14);box-shadow:0 0 14px rgba(56,189,248,.25)}
+.tg span{font:500 11px 'JetBrains Mono',monospace;padding:4px 9px;border-radius:999px;border:1px solid rgba(129,140,248,.35);background:rgba(129,140,248,.08);color:#C7D2FE}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margin:0 0 22px;font:600 12px 'JetBrains Mono',monospace;letter-spacing:.12em;color:var(--mu)}.meta b{color:#E0F2FE;font-weight:700}.meta i{color:var(--in);font-style:normal}
+.gow{text-align:center}
+.go{position:relative;overflow:hidden;padding:19px 46px;border-radius:999px;cursor:pointer;color:#fff;font:700 15px 'JetBrains Mono',monospace;letter-spacing:.2em;border:1px solid rgba(56,189,248,.6);background:linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,.03) 60%,rgba(56,189,248,.08));backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 0 0 1px rgba(99,102,241,.25),0 0 34px rgba(56,189,248,.28),inset 0 1px 0 rgba(255,255,255,.3);animation:gl 3.4s ease-in-out infinite;transition:transform .3s cubic-bezier(.16,1,.3,1),box-shadow .3s,border-color .3s}
+@keyframes gl{50%{box-shadow:0 0 0 1px rgba(99,102,241,.35),0 0 52px rgba(56,189,248,.45),inset 0 1px 0 rgba(255,255,255,.3)}}
+.go:after{content:"";position:absolute;top:0;left:-70%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.38),transparent);transform:skewX(-20deg);transition:left .9s cubic-bezier(.16,1,.3,1)}
+.go:hover{transform:translateY(-3px);border-color:rgba(125,211,252,.95)}.go:hover:after{left:140%}.go:active{transform:translateY(0) scale(.965);transition-duration:.1s}.go:disabled{cursor:default}
+.note{max-width:520px;margin:18px auto 0;text-align:center;color:var(--mu);font-size:12.5px}
+@media(max-width:620px){.bc,.bc.w{grid-column:span 6}.hero{padding-top:18px}.go{padding:18px 30px;font-size:13px}}
+@media(prefers-reduced-motion:reduce){.rise,.amb i,.go,.cap2 u{animation:none!important}.rise{opacity:1}}
+
+.dash{transition:opacity .5s}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+.pn2{position:relative;overflow:hidden;padding:20px;border-radius:20px;background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(18,22,29,.6));border:1px solid var(--bd);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 16px 50px rgba(0,0,0,.35)}
+.pn2:before{content:"";position:absolute;top:-70px;right:-70px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(99,102,241,.28),transparent 70%);pointer-events:none}
+.lb{font:700 11px 'JetBrains Mono',monospace;letter-spacing:.16em;color:var(--ac);margin-bottom:10px}
+.hs{text-align:center}.hs .cap{padding:14px 40px}.hs .cap b{font-size:76px;text-shadow:0 0 30px rgba(56,189,248,.45)}
+.hs .lv{font:700 12px 'JetBrains Mono',monospace;letter-spacing:.1em;color:#E0F2FE;margin:12px 0 4px}.hs .st{font:13px 'JetBrains Mono',monospace;color:var(--mu)}
+.gs,.rs{width:100%;height:auto;display:block}.tk{font:500 9.5px 'JetBrains Mono',monospace;fill:#94A3B8}.rl{font:600 11px 'Inter',sans-serif;fill:#E2E8F0}.rv{font:700 11px 'JetBrains Mono',monospace;fill:#38BDF8}
+.gline{stroke-dasharray:1;stroke-dashoffset:1;animation:dsh 1.8s cubic-bezier(.16,1,.3,1) .3s forwards}@keyframes dsh{to{stroke-dashoffset:0}}
+.gfill,.gmk{opacity:0;animation:fi .9s ease 1.3s forwards}
+.rp{transform-origin:180px 160px;animation:rg 1.1s cubic-bezier(.16,1,.3,1) .4s both}@keyframes rg{from{transform:scale(0);opacity:0}to{transform:scale(1);opacity:1}}
+.rd{opacity:0;animation:fi .6s ease 1.2s forwards}
+.pcx{text-align:center;margin:8px 0 0;font-size:14px;color:var(--mu)}.pcx b{color:var(--ac);font:700 18px 'JetBrains Mono',monospace}
+.an{display:flex;flex-direction:column;gap:12px}.an .ax{display:flex;justify-content:space-between;font-size:13px}.an .ax span:last-child{font:700 13px 'JetBrains Mono',monospace;color:var(--ac)}
+.bx{padding:12px 14px;border-radius:14px;border:1px solid;font-size:13.5px}.bx b{display:block;font:700 11px 'JetBrains Mono',monospace;letter-spacing:.14em;margin-bottom:4px}
+.bx.g{border-color:rgba(16,185,129,.5);background:rgba(16,185,129,.08)}.bx.g b{color:#34d399}.bx.r{border-color:rgba(56,189,248,.45);background:rgba(56,189,248,.07)}.bx.r b{color:var(--ac)}
+.tabs,.flt{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.tb,.fb{cursor:pointer;color:var(--tx);font:600 13px Inter,sans-serif;padding:11px 16px;border-radius:12px;border:1px solid var(--bd);background:var(--gl);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:.2s}
+.fb{font:600 12px 'JetBrains Mono',monospace;padding:8px 12px}.tb:hover,.fb:hover{border-color:rgba(56,189,248,.6)}
+.tb.on,.fb.on{border-color:var(--ac);background:rgba(56,189,248,.12);box-shadow:0 0 18px rgba(56,189,248,.25)}
+.lst{display:flex;flex-direction:column;gap:8px}
+.rw{display:flex;align-items:center;gap:12px;text-align:left;width:100%;padding:12px 14px;border-radius:14px;border:1px solid;color:var(--tx);font:inherit;font-size:14px;cursor:pointer;transition:.2s;animation:up .5s cubic-bezier(.16,1,.3,1) both}
+.rw b{flex:none;min-width:32px;font:700 13px 'JetBrains Mono',monospace;color:var(--mu)}.rw span{flex:1}.rw i{font-style:normal;font-weight:700}
+.rw.ok{border-color:rgba(16,185,129,.45);background:rgba(16,185,129,.07)}.rw.ok i{color:#34d399}.rw.bad{border-color:rgba(225,29,72,.5);background:rgba(225,29,72,.08)}.rw.bad i{color:#fb7185}
+.rw:hover{transform:translateX(3px);box-shadow:0 0 18px rgba(56,189,248,.2)}
+@media(max-width:700px){.row2{grid-template-columns:1fr}.tb{width:100%;text-align:left}}
+@media(max-width:520px){.card{padding:18px}.q{font-size:18px}.stp{font-size:22px}}
+
+/* ===== dev.KAGERO PLATFORM ===== */
+.scr{display:none;position:relative;z-index:1;opacity:0;transform:translateY(12px);transition:opacity .5s ease,transform .5s ease}
+.scr.on{display:block}.scr.shown{opacity:1;transform:none}
+#bar{display:none}body[data-s=test] #bar{display:block}
+.kw{max-width:1120px;margin:0 auto;padding:26px 18px 70px}
+.kbrand{font:700 15px 'Space Grotesk',sans-serif;letter-spacing:.14em;background:linear-gradient(90deg,#7DD3FC,#818CF8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ktop{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:26px}
+.kbtn{cursor:pointer;color:var(--tx);font:600 13px Inter,sans-serif;padding:10px 16px;border-radius:12px;border:1px solid var(--bd);background:var(--gl);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:.2s}
+.kbtn:hover{border-color:rgba(56,189,248,.6);box-shadow:0 0 18px rgba(56,189,248,.25)}
+/* auth */
+#s-auth.on{display:flex;align-items:center;justify-content:center;min-height:100vh;padding:24px;overflow:hidden}
+.kwaves{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.9}
+.kwaves path{fill:none;stroke-linecap:round;filter:drop-shadow(0 0 10px rgba(56,189,248,.7));animation:kwv 16s ease-in-out infinite alternate}
+.kwaves path:nth-child(2){animation-duration:21s;animation-delay:-5s;filter:drop-shadow(0 0 12px rgba(99,102,241,.8))}
+.kwaves path:nth-child(3){animation-duration:25s;animation-delay:-9s;filter:drop-shadow(0 0 12px rgba(251,113,133,.6))}
+@keyframes kwv{from{transform:translate(-3%,-2%) scale(1.04)}to{transform:translate(3%,3%) scale(1.04)}}
+.kgl{position:relative;width:100%;max-width:410px;padding:34px 30px 28px;border-radius:28px;background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(10,13,22,.55));border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(24px) saturate(1.3);-webkit-backdrop-filter:blur(24px) saturate(1.3);box-shadow:0 30px 90px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.12)}
+.kgl .dt{position:absolute;width:5px;height:5px;border-radius:50%;background:#7DD3FC;box-shadow:0 0 8px #38BDF8}
+.kgl .dt:nth-of-type(1){top:9px;left:9px}.kgl .dt:nth-of-type(2){top:9px;right:9px}.kgl .dt:nth-of-type(3){bottom:9px;left:9px}.kgl .dt:nth-of-type(4){bottom:9px;right:9px}
+.kgl h1{font-size:34px;margin:18px 0 2px;letter-spacing:-.01em}
+.ksw{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;border-radius:14px;background:rgba(3,5,10,.5);border:1px solid var(--bd);margin:18px 0 6px}
+.ksw button{cursor:pointer;border:0;border-radius:10px;padding:10px;background:transparent;color:var(--mu);font:600 13px Inter,sans-serif;transition:.25s}
+.ksw button.on{background:linear-gradient(135deg,rgba(56,189,248,.22),rgba(99,102,241,.28));color:var(--tx);box-shadow:0 0 18px rgba(56,189,248,.25)}
+.kf{position:relative;margin-top:14px}.kf label{display:block;font:700 10.5px 'JetBrains Mono',monospace;letter-spacing:.14em;color:var(--mu);margin:0 0 6px 2px}
+.kf input{font:500 16px Inter,sans-serif;padding:14px 46px 14px 16px;color:var(--tx);background:rgba(3,5,10,.45);border-radius:14px}
+.kf button{position:absolute;right:6px;bottom:6px;width:38px;height:38px;border:0;border-radius:10px;background:transparent;color:var(--mu);cursor:pointer;display:grid;place-items:center}.kf button:hover{color:var(--ac)}
+.kmsg{min-height:20px;margin:12px 2px 0;font-size:13px;color:#fb7185}.kmsg.ok{color:var(--ac)}
+.kgo{width:100%;margin-top:6px;cursor:pointer;padding:15px;border-radius:14px;border:1px solid rgba(56,189,248,.6);color:var(--tx);font:700 14px 'Space Grotesk',sans-serif;letter-spacing:.1em;background:linear-gradient(135deg,rgba(56,189,248,.25),rgba(99,102,241,.35));box-shadow:0 0 28px rgba(56,189,248,.25);transition:.25s}
+.kgo:hover:not(:disabled){box-shadow:0 0 40px rgba(56,189,248,.5);transform:translateY(-2px)}.kgo:disabled{opacity:.5}
+/* hub */
+.kgrid{display:grid;gap:18px;grid-template-columns:1fr 1fr}
+.kportal{position:relative;overflow:hidden;min-height:300px;padding:30px;border-radius:26px;border:1px solid var(--bd);background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(14,18,28,.6));backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);display:flex;flex-direction:column;justify-content:flex-end;text-align:left;color:var(--tx);font:inherit;width:100%}
+.kportal h3{font:700 26px 'Space Grotesk',sans-serif;margin:6px 0 8px;letter-spacing:.02em}.kportal p{margin:0;color:var(--mu);font-size:14px;max-width:360px}
+.kportal .tag{font:700 11px 'JetBrains Mono',monospace;letter-spacing:.16em;color:var(--ac)}
+button.kportal{cursor:pointer;transition:.3s}
+button.kportal:hover{transform:translateY(-4px);border-color:rgba(56,189,248,.7);box-shadow:0 0 0 1px rgba(56,189,248,.4),0 0 60px rgba(56,189,248,.28),0 24px 70px rgba(0,0,0,.5)}
+button.kportal:before{content:"";position:absolute;top:-90px;right:-90px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(99,102,241,.45),transparent 70%)}
+.kportal .art{position:absolute;top:18px;right:18px;width:46%;max-width:220px;opacity:.95}
+.klock{cursor:not-allowed;border-style:dashed;filter:saturate(.6)}.klock>*:not(.kbadge){opacity:.5;filter:blur(1.2px)}
+.klock:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.025) 0 8px,transparent 8px 16px);pointer-events:none}
+.kbadge{position:absolute;top:18px;right:18px;z-index:2;padding:8px 14px;border-radius:999px;font:700 11px 'JetBrains Mono',monospace;letter-spacing:.14em;color:#E0F2FE;background:rgba(56,189,248,.14);border:1px solid rgba(56,189,248,.7);box-shadow:0 0 22px rgba(56,189,248,.5),inset 0 0 12px rgba(56,189,248,.2);text-shadow:0 0 10px #38BDF8;opacity:1!important;filter:none!important;animation:kpl 2.4s ease-in-out infinite}
+@keyframes kpl{50%{box-shadow:0 0 34px rgba(99,102,241,.8),inset 0 0 12px rgba(99,102,241,.3)}}
+/* dashboard */
+.kd{display:grid;gap:16px;grid-template-columns:repeat(12,1fr)}
+.kd>.pn2{min-width:0}.c4{grid-column:span 4}.c5{grid-column:span 5}.c7{grid-column:span 7}.c12{grid-column:span 12}
+.kav{display:flex;align-items:center;gap:16px}.kav .av{width:68px;height:68px;border-radius:20px;display:grid;place-items:center;font:700 30px 'Space Grotesk',sans-serif;background:linear-gradient(135deg,#38BDF8,#6366F1);color:#03111c;box-shadow:0 0 30px rgba(99,102,241,.5)}
+.kav b{display:block;font:700 22px 'Space Grotesk',sans-serif;word-break:break-all}.kbig{font:700 44px 'JetBrains Mono',monospace;color:var(--ac);text-shadow:0 0 26px rgba(56,189,248,.45);line-height:1.1}
+.kmu{font:13px 'JetBrains Mono',monospace;color:var(--mu)}
+.kring{display:flex;align-items:center;gap:16px}.kring svg{width:120px;height:120px;flex:none;filter:drop-shadow(0 0 10px rgba(99,102,241,.55))}
+.kring .ct{font:700 30px 'JetBrains Mono',monospace;fill:#F8FAFC}
+.kspark{width:100%;height:auto;display:block;overflow:visible}.kspark .ln{stroke-dasharray:1;stroke-dashoffset:1;animation:dsh 1.8s cubic-bezier(.16,1,.3,1) .2s forwards}
+.klv{display:flex;flex-direction:column;gap:12px}
+.klvc{position:relative;text-align:left;padding:18px;border-radius:18px;border:1px solid var(--bd);background:var(--gl);color:var(--tx);font:inherit;overflow:hidden}
+.klvc b{display:block;font:700 13px 'JetBrains Mono',monospace;letter-spacing:.06em;margin-bottom:6px}
+button.klvc{cursor:pointer;border-color:rgba(56,189,248,.5);background:linear-gradient(135deg,rgba(56,189,248,.12),rgba(99,102,241,.16));transition:.25s}
+button.klvc:hover{box-shadow:0 0 34px rgba(56,189,248,.35);transform:translateY(-2px)}
+.klvc .go2{display:inline-block;margin-top:10px;padding:8px 14px;border-radius:10px;background:var(--ac);color:#03111c;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.08em}
+.klvc.lk{opacity:.7;cursor:not-allowed}.klvc.lk .kbadge{top:12px;right:12px;padding:5px 10px;font-size:10px}
+.klb{display:flex;flex-direction:column;gap:8px}
+.klr{display:flex;align-items:center;gap:12px;padding:11px 14px;border-radius:14px;border:1px solid var(--bd);background:var(--gl)}
+.klr .rk{width:30px;font:700 13px 'JetBrains Mono',monospace;color:var(--mu)}.klr .nm{flex:1;word-break:break-all}.klr .sc{font:700 15px 'JetBrains Mono',monospace;color:var(--ac)}
+.klr:nth-child(1) .rk{color:#7DD3FC;text-shadow:0 0 10px #38BDF8}.klr:nth-child(2) .rk{color:#A5B4FC}.klr:nth-child(3) .rk{color:#FDA4AF}
+.klr.me{border-color:var(--ac);background:rgba(56,189,248,.1);box-shadow:0 0 22px rgba(56,189,248,.28)}
+#ktoast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(30px);opacity:0;z-index:99;padding:12px 18px;border-radius:14px;background:rgba(14,18,28,.92);border:1px solid rgba(251,113,133,.6);color:#fecdd3;font-size:13px;transition:.4s;pointer-events:none}#ktoast.on{opacity:1;transform:translateX(-50%)}
+@media(max-width:900px){.c4,.c5,.c7{grid-column:span 12}.kgrid{grid-template-columns:1fr}}
+
+/* =================== HOLO UPGRADE =================== */
+:root{--ac:#38BDF8;--in:#6366F1;--vi:#A855F7;--holo:linear-gradient(115deg,#38BDF8,rgba(99,102,241,.35) 22%,rgba(255,255,255,.08) 42%,#A855F7 62%,rgba(99,102,241,.2) 80%,#38BDF8)}
+html{background:var(--bg);-webkit-text-size-adjust:100%}
+body{min-height:100vh;min-height:100dvh;overscroll-behavior:none;-webkit-tap-highlight-color:transparent;padding-left:env(safe-area-inset-left,0);padding-right:env(safe-area-inset-right,0);
+background:radial-gradient(900px 500px at 15% -10%,rgba(56,189,248,.13),transparent),radial-gradient(800px 600px at 100% 100%,rgba(168,85,247,.12),transparent),radial-gradient(rgba(125,211,252,.13) 1px,transparent 1.4px) 0 0/16px 16px,linear-gradient(rgba(99,102,241,.07) 1px,transparent 1px) 0 0/64px 64px,linear-gradient(90deg,rgba(99,102,241,.07) 1px,transparent 1px) 0 0/64px 64px,var(--bg)}
+/* голографічна окантовка */
+.card:not(.dash),.pn2,.kgl,.kportal,.mc{position:relative;backdrop-filter:blur(24px) saturate(1.35);-webkit-backdrop-filter:blur(24px) saturate(1.35)}
+.card:not(.dash):after,.pn2:after,.kgl:after,.kportal:not(.klock):before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:var(--holo);background-size:300% 100%;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;opacity:.55;animation:holo 9s linear infinite;width:auto;height:auto;top:0;right:0}
+@keyframes holo{to{background-position:300% 0}}
+.mc{position:static}
+button.kportal:before{opacity:.7}
+.btn,.kbtn,.tb,.fb,.opt,.kgo{touch-action:manipulation}
+.btn:active:not(:disabled),.kbtn:active,.opt:active,.kgo:active:not(:disabled),.klvc:active,.p-sw button:active{transform:scale(.97)!important;transition-duration:.08s}
+.btn{position:relative;overflow:hidden;background:linear-gradient(135deg,rgba(56,189,248,.2),rgba(99,102,241,.28),rgba(168,85,247,.22));box-shadow:0 0 22px rgba(99,102,241,.28)}
+.btn:not(:disabled):after,.kgo:after{content:"";position:absolute;top:0;bottom:0;width:35%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.28),transparent);transform:skewX(-20deg);animation:sheen 3.8s ease-in-out infinite}
+.kgo{position:relative;overflow:hidden}@keyframes sheen{55%,100%{left:130%}}
+/* термінал запитань */
+#s-test .card:not(.dash){padding:0;overflow:hidden;border-color:transparent;background:linear-gradient(165deg,rgba(23,30,48,.72),rgba(9,12,21,.78));box-shadow:0 24px 70px rgba(0,0,0,.55),0 0 50px rgba(99,102,241,.14)}
+#s-test .card.mem{padding:22px 16px}
+.term{display:flex;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid rgba(125,211,252,.18);background:linear-gradient(90deg,rgba(56,189,248,.12),rgba(168,85,247,.08));font:700 11px 'JetBrains Mono',monospace;letter-spacing:.12em;color:#BAE6FD}
+.term u{flex:none;width:8px;height:8px;border-radius:2px;background:var(--ac);box-shadow:0 0 10px var(--ac);animation:pl 2s infinite}.term em{margin-left:auto;font-style:normal;color:#c4b5fd;text-transform:uppercase;text-align:right}
+#s-test .qb{margin:14px 14px 0;border-color:rgba(125,211,252,.2);background:repeating-linear-gradient(0deg,rgba(125,211,252,.028) 0 1px,transparent 1px 4px),rgba(3,6,14,.55);box-shadow:inset 0 0 30px rgba(56,189,248,.07)}
+.az{padding:0 14px 18px}.az .dv{margin:20px 0 14px}
+#s-test .opt{min-width:0;background:linear-gradient(160deg,rgba(99,102,241,.16),rgba(13,18,32,.75));border-color:rgba(129,140,248,.34);box-shadow:inset 0 1px 0 rgba(255,255,255,.07);backdrop-filter:none;-webkit-backdrop-filter:none}
+#s-test .opt.sel{border-color:var(--ac);background:linear-gradient(160deg,rgba(56,189,248,.26),rgba(168,85,247,.18));box-shadow:0 0 0 1px var(--ac),0 0 26px rgba(56,189,248,.45),inset 0 0 20px rgba(56,189,248,.14)}
+@media(hover:none){.opt:hover:not(.sel){transform:none}}
+.og.g .opt svg{width:100%;height:auto;max-height:118px}
+.og.g .ao svg{height:auto;max-height:110px}
+.vis svg{min-width:0}.vis.duo{gap:14px;align-items:flex-start}.vis.duo>div{line-height:1.8}.vis.duo svg{width:104px;max-width:100%}
+/* формули */
+.fx{overflow-x:auto;padding:14px 12px;margin:0 0 14px;border-radius:14px;border:1px solid rgba(168,85,247,.35);background:rgba(8,10,20,.65);box-shadow:inset 0 0 26px rgba(168,85,247,.1);font-size:19px;color:#E0F2FE;text-align:center}
+.fx math{display:block;width:max-content;min-width:100%;margin:8px 0;font-size:1em}
+.fx.chain{font:700 21px/1.9 'JetBrains Mono',monospace;letter-spacing:.02em}
+.how{margin:0 0 14px;padding:12px 14px;border-radius:14px;border:1px dashed rgba(56,189,248,.45);background:rgba(56,189,248,.06);font-size:13.5px;color:var(--mu)}.how b{color:var(--ac)}.how p{margin:8px 0 0}
+.how .code{margin-top:8px;font:700 14px/1.7 'JetBrains Mono',monospace;color:#fff}.how .abc{display:grid;grid-template-columns:repeat(11,1fr);gap:3px;text-align:center}.how .abc span{border:1px solid var(--bd);border-radius:6px;line-height:1.2;padding:3px 0}.how .abc i{display:block;font:500 9px 'JetBrains Mono';color:var(--mu)}
+/* динамічна пам'ять */
+#s-test .card.dyn{backdrop-filter:none;-webkit-backdrop-filter:none}
+.mhd{display:flex;justify-content:space-between;align-items:center;font:700 12px 'JetBrains Mono',monospace;letter-spacing:.14em;color:var(--mu)}.mhd b{font-size:34px;color:var(--ac)}
+.arena{position:relative;overflow:hidden;height:min(62vh,460px);height:min(62dvh,460px);margin-top:10px;border-radius:16px;border:1px solid rgba(56,189,248,.45);background:radial-gradient(rgba(125,211,252,.12) 1px,transparent 1.4px) 0 0/22px 22px,#04060d;box-shadow:inset 0 0 40px rgba(99,102,241,.2);user-select:none;-webkit-user-select:none}
+.mit{position:absolute;left:0;top:0;display:flex;align-items:center;justify-content:center;will-change:transform;font-family:'Space Grotesk',sans-serif;line-height:1}.mit svg{width:100%;height:100%}.mit b{font-weight:700}
+.mstill{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:12px}.mstill>span{width:84px;padding:8px 4px;border:1px solid var(--bd);border-radius:10px;text-align:center}.mstill svg{width:34px!important;height:34px!important}.mstill b{font:700 30px 'Space Grotesk'}.mstill small{display:block;font-size:10px;color:var(--mu)}
+.ioshint{margin:-12px 0 18px;padding:10px 14px;border-radius:12px;border:1px solid rgba(56,189,248,.35);background:rgba(56,189,248,.07);font-size:13px;color:#BAE6FD}
+/* дашборд */
+.kd{align-items:stretch}
+.p-prof,.p-last,.p-best{grid-column:span 4}.p-chart{grid-column:span 7}.p-lv{grid-column:span 5}.p-lb,.p-sw{grid-column:span 12}
+.p-prof{order:1}.p-last{order:2}.p-best{order:3}.p-chart{order:4}.p-lv{order:5}.p-sw{order:0;display:flex;align-items:center;justify-content:flex-end;gap:6px}.p-lb{order:6}
+.p-sw span{margin-right:auto}.p-sw button{cursor:pointer;padding:9px 14px;border-radius:10px;border:1px solid var(--bd);background:var(--gl);color:var(--mu);font:700 11px 'JetBrains Mono',monospace;letter-spacing:.1em;transition:.2s}
+.p-sw button.on{color:#fff;border-color:var(--ac);background:linear-gradient(135deg,rgba(56,189,248,.22),rgba(168,85,247,.22));box-shadow:0 0 18px rgba(56,189,248,.28)}
+.kbig.sm{font-size:32px}.klvc b small{display:block;margin-top:3px;font-size:10px;color:var(--mu);letter-spacing:.08em}.klvc .mu{display:block}
+button.klvc.l2{border-color:rgba(168,85,247,.65);background:linear-gradient(135deg,rgba(99,102,241,.16),rgba(168,85,247,.22));box-shadow:0 0 22px rgba(168,85,247,.18)}.klvc.l2 .go2{background:linear-gradient(135deg,#A855F7,#6366F1);color:#fff}
+.lvb{font:700 10px 'JetBrains Mono',monospace;padding:3px 7px;border-radius:999px;border:1px solid rgba(56,189,248,.5);color:#BAE6FD}.lvb.l2{border-color:rgba(168,85,247,.7);color:#e9d5ff}
+@media(max-width:767px){
+.kw{padding:12px 10px 28px}.ktop{margin-bottom:12px;gap:8px}.kbtn{padding:9px 12px}#s-dash .kbrand{font-size:11px;text-align:right}
+.kd{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}.kd>.pn2{padding:13px;border-radius:16px}.kd .lb{font-size:9.5px;letter-spacing:.1em;margin-bottom:8px}
+.p-prof,.p-lv,.p-sw,.p-chart,.p-lb{grid-column:1/-1}.p-last,.p-best{grid-column:span 1}
+.p-prof{order:1}.p-lv{order:2}.p-sw{order:3}.p-last{order:4}.p-best{order:5}.p-chart{order:6}.p-lb{order:7}
+.kd>.p-prof{padding:9px 12px}.p-prof .lb{display:none}.kav{gap:10px}.kav .av{width:36px;height:36px;border-radius:11px;font-size:18px}.kav .who{flex:1;display:flex;align-items:center;justify-content:space-between;gap:8px;min-width:0}.kav b{font-size:16px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.kav .kmu{white-space:nowrap}
+.p-lv .klv{display:grid;grid-template-columns:1fr 1fr;gap:8px}.klvc{display:flex;flex-direction:column;padding:11px;border-radius:14px}.klvc .mu{font-size:11.5px;line-height:1.35}.klvc .go2{margin-top:auto;text-align:center;padding:9px 4px}.klvc b small{font-size:9px;min-height:2.6em}.klvc .mu{margin-bottom:9px}
+.p-sw{justify-content:stretch}.p-sw span{display:none}.p-sw button{flex:1;padding:8px}
+.p-last,.p-best{text-align:center}.kring{flex-direction:column;gap:2px}.kring svg{width:88px;height:88px}.kbig{font-size:38px}.kbig.sm{font-size:17px!important}.p-last .kmu,.p-best .kmu{font-size:11px}.p-best{display:flex;flex-direction:column}.p-best .kbig{margin:auto 0 0;font-size:46px}.p-best .kmu{margin-bottom:auto}
+.p-chart .kspark{max-height:96px}.klb{gap:5px}.klr{padding:7px 10px;gap:8px;border-radius:10px;font-size:13px}.klr .rk{width:26px}
+main{padding:14px 10px calc(30px + env(safe-area-inset-bottom,0px))}.hd{font-size:11px;margin-bottom:10px;gap:8px}
+.q{font-size:17px}#s-test .qb{margin:10px 8px 0;padding:14px 10px 4px}.az{padding:0 8px 12px}.term{padding:10px 12px;font-size:10px}
+#s-test .vis{padding:9px;gap:10px}.og{gap:8px}.og.g .opt{padding:28px 5px 7px}.og.t{grid-template-columns:1fr}.og.t.d{grid-template-columns:1fr 1fr}.og.t.d .opt:last-child{grid-column:1/-1}.og.t .opt{padding:12px}
+.fx{font-size:16px;padding:10px 8px}.fx.chain{font-size:18px}.how .abc{grid-template-columns:repeat(7,1fr)}
+#ftw .btn{width:100%}.ft{margin-top:12px}.kgl{padding:28px 20px 22px}}
+@media(prefers-reduced-motion:reduce){.card:after,.pn2:after,.kgl:after,.kportal:before,.btn:after,.kgo:after{animation:none!important}}
+.vis.duo div,.vis.duo>div{font:500 12px 'JetBrains Mono',ui-monospace,monospace}input{font-family:'JetBrains Mono',ui-monospace,monospace}
+
+/* ========== REFERENCE STYLE: deep glass ========== */
+:root{--bg:#04060D;--mu:#8E9BB8;--glass:linear-gradient(158deg,rgba(36,52,96,.42),rgba(12,17,34,.66) 48%,rgba(8,11,24,.74));--edge:linear-gradient(155deg,rgba(190,215,255,.42),rgba(120,150,255,.1) 28%,rgba(120,140,220,.07) 68%,rgba(168,85,247,.34))}
+body{background:radial-gradient(620px 520px at 108% 22%,rgba(255,112,58,.2),transparent 68%),radial-gradient(720px 520px at -8% -4%,rgba(37,99,235,.2),transparent 70%),radial-gradient(900px 340px at 50% -90px,rgba(120,165,255,.17),transparent 70%),radial-gradient(700px 600px at 20% 108%,rgba(91,60,220,.15),transparent 70%),var(--bg)}
+body:before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:linear-gradient(rgba(130,160,255,.075) 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,rgba(130,160,255,.075) 1px,transparent 1px) 0 0/48px 48px;-webkit-mask:radial-gradient(ellipse 85% 62% at 50% 0,#000,transparent 78%);mask:radial-gradient(ellipse 85% 62% at 50% 0,#000,transparent 78%)}
+.amb i{opacity:.55}
+.card:not(.dash),.pn2,.mc{background:var(--glass);border-color:transparent;border-radius:20px;box-shadow:0 18px 50px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.05)}
+.card:not(.dash):after,.pn2:after,.kportal:not(.klock):before{background:var(--edge);animation:none;opacity:1}
+.pn2:before{background:radial-gradient(circle,rgba(59,100,246,.22),transparent 70%)}
+.pn2 .lb{font:600 13px Inter,sans-serif;letter-spacing:.01em;text-transform:none;color:#E6EDFF}
+#s-test .card:not(.dash){background:var(--glass);border-color:transparent}
+/* кутові точки */
+.term,#s-test .card.mem{position:relative}
+#s-test .card:not(.dash):before,.kgl:before{content:"";position:absolute;inset:7px;pointer-events:none;z-index:3;--d:radial-gradient(circle,rgba(214,230,255,.85) 1.6px,transparent 2.4px);background:var(--d) 0 0/6px 6px no-repeat,var(--d) 100% 0/6px 6px no-repeat,var(--d) 0 100%/6px 6px no-repeat,var(--d) 100% 100%/6px 6px no-repeat}
+.term{padding-left:22px;padding-right:22px;background:linear-gradient(180deg,rgba(110,150,255,.12),transparent)}
+#s-test .qb{background:rgba(3,6,16,.5);box-shadow:inset 0 1px 0 rgba(255,255,255,.04)}
+#s-test .opt{background:linear-gradient(180deg,rgba(255,255,255,.065),rgba(255,255,255,.015));border-color:rgba(205,220,255,.2)}
+#s-test .opt.sel{border-color:#60A5FA;background:linear-gradient(180deg,rgba(59,130,246,.3),rgba(99,102,241,.14))}
+/* ---------- вхід ---------- */
+#s-auth.on{isolation:isolate}
+#aur{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.kgl{z-index:1;max-width:390px;padding:40px 30px 26px;border-radius:24px;border:0;background:linear-gradient(160deg,rgba(210,225,255,.11),rgba(60,70,120,.12) 35%,rgba(10,12,28,.42));backdrop-filter:blur(30px) saturate(1.25);-webkit-backdrop-filter:blur(30px) saturate(1.25);box-shadow:0 40px 100px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.16)}
+.kgl:after{background:linear-gradient(150deg,rgba(255,255,255,.55),rgba(255,255,255,.1) 30%,rgba(255,255,255,.07) 70%,rgba(255,255,255,.34));animation:none;opacity:1}
+.kgl .dt{display:none}.kgl .kbrand{font-size:12px}.kgl h1{font:700 44px/1.05 Inter,system-ui,sans-serif;letter-spacing:-.03em;margin:20px 0 4px}#kS{color:#DCE5FA;font-weight:600;font-size:13.5px}
+.ksw{display:none}#kn,#kp{background:rgba(255,255,255,.025);border:1px solid rgba(225,235,255,.34);border-radius:13px;padding:15px 50px 15px 16px;font-size:16px}#kn:focus,#kp:focus{border-color:#BFDBFE;box-shadow:0 0 22px rgba(96,165,250,.3);background:rgba(255,255,255,.06)}
+.kgl input::placeholder{color:rgba(220,230,255,.5)}
+.kf{margin-top:14px}.kgl .kf:first-of-type{margin-top:28px}.kf label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.kf button,.kic{position:absolute;right:7px;top:50%;bottom:auto;transform:translateY(-50%);color:#E6EDFF}.kic{right:16px;display:grid;pointer-events:none}.kf button:active{transform:translateY(-50%) scale(.94)}
+.krem{display:flex;align-items:center;gap:8px;margin:12px 2px 0;font-size:13px;font-weight:600;cursor:pointer}.krem input{width:16px;height:16px;margin:0;padding:0;accent-color:#3B82F6;box-shadow:none}
+.kgo{margin-top:8px;background:linear-gradient(180deg,rgba(255,255,255,.1),rgba(255,255,255,.025));border:1px solid rgba(230,240,255,.46);border-radius:13px;font:600 15px Inter,sans-serif;letter-spacing:.01em;box-shadow:inset 0 1px 0 rgba(255,255,255,.14)}
+.kgo:hover:not(:disabled){background:linear-gradient(180deg,rgba(255,255,255,.18),rgba(255,255,255,.06));box-shadow:0 0 34px rgba(147,197,253,.35)}
+.kalt{margin:16px 2px 0;font-size:13px;color:#B9C5E0}.kalt button{border:0;background:none;padding:4px 0;color:#fff;font:700 13px Inter,sans-serif;cursor:pointer}
+/* ---------- дашборд ---------- */
+#s-dash .kw{max-width:1120px}
+.rail{position:fixed;z-index:15;left:14px;top:14px;bottom:14px;width:68px;display:flex;flex-direction:column;align-items:center;gap:10px;padding:16px 0;border-radius:22px;background:linear-gradient(180deg,rgba(18,27,55,.82),rgba(7,10,22,.9));border:1px solid rgba(130,160,255,.14);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px)}
+#s-dash.shown{transform:none}
+.rail button{width:46px;height:46px;display:grid;place-items:center;border:1px solid transparent;border-radius:14px;background:transparent;color:#7584A8;cursor:pointer;transition:.25s}.rail svg{width:22px;height:22px}.rail span{display:none}
+.rail button:hover,.rail button:focus-visible{color:#BFDBFE;background:rgba(59,130,246,.16);border-color:rgba(96,165,250,.35);box-shadow:0 0 22px rgba(59,130,246,.35)}
+.rail button:last-child{margin-top:auto}
+@media(min-width:768px){#s-dash{padding-left:82px}}
+.p-prof{grid-column:span 8;order:1;min-height:210px;overflow:hidden}.p-best{order:2}.p-prof .motto{position:relative;z-index:1;margin:18px 0 0;max-width:230px;font-size:14px;color:#C7D3EE}
+.gtop{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:flex-start;gap:10px}.kav .av{border-radius:50%}.kav .hi{display:block;font-size:13px;color:#AEBBD8}
+.clk{text-align:right}.clk b{display:inline-block;padding:7px 12px;border-radius:10px;background:rgba(70,100,180,.2);border:1px solid rgba(130,160,255,.2);font:600 13px Inter,sans-serif}.clk span{display:block;margin-top:6px;font-size:12px;color:var(--mu)}
+.hwave{position:absolute;left:0;right:0;bottom:0;width:100%;height:84px;filter:drop-shadow(0 0 8px rgba(59,130,246,.8))}
+.p-best{grid-column:span 4;background:linear-gradient(200deg,rgba(255,118,62,.22),rgba(40,40,86,.4) 42%,rgba(8,11,24,.74))}
+.p-last{grid-column:span 5;order:3}.p-lv{grid-column:span 7;order:4}.p-chart{grid-column:span 7;order:5}.p-week{grid-column:span 5;order:6}.p-sw{grid-column:span 12;order:0}.p-stat{grid-column:span 4;order:7}.p-lb{grid-column:span 8;order:8}
+.p-best .kbig{margin-top:18px;font:600 66px Inter,sans-serif;color:#fff;text-shadow:0 0 34px rgba(255,140,90,.5)}
+.kring svg{width:132px;height:132px;filter:drop-shadow(0 0 12px rgba(99,102,241,.75))}.kbig{font-family:Inter,sans-serif;font-weight:600}
+.bars{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;height:130px;margin:8px 0 6px}.bar{position:relative;display:flex;flex-direction:column;align-items:center;gap:7px;padding-top:20px;font-size:11px;color:var(--mu);min-height:0}.bar i{flex:1;width:8px;border-radius:9px;background:rgba(110,140,220,.12);display:flex;align-items:flex-end;overflow:hidden}.bar s{display:block;width:100%;border-radius:9px;background:linear-gradient(180deg,#60A5FA,#4F46E5);box-shadow:0 0 12px #3B82F6}.bar em{position:absolute;top:0;font:600 10px Inter;font-style:normal;color:#fff;padding:1px 6px;border-radius:6px;background:rgba(80,110,200,.35)}.bar.now span{color:#fff;font-weight:700}
+.mtr{margin:12px 0}.mtr>div:first-child{display:flex;justify-content:space-between;font-size:13px}.mtr .pb{height:5px}
+.klvc{border-radius:16px}.klvc b{font-family:Inter,sans-serif;font-size:14px}
+@media(max-width:900px){.kd>.pn2{grid-column:1/-1}.kd>.p-last,.kd>.p-best{grid-column:span 6}}
+@media(max-width:767px){
+#s-dash .kw{padding-bottom:calc(92px + env(safe-area-inset-bottom,0px))}#s-dash .ktop{display:none}
+.rail{top:auto;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));width:auto;height:62px;flex-direction:row;justify-content:space-around;padding:0 6px;gap:0}
+.rail button{width:60px;height:50px;align-content:center;gap:2px}.rail span{display:block;font:600 9.5px Inter,sans-serif}.rail svg{width:20px;height:20px}.rail button:last-child{margin-top:0}
+.kd>.p-prof,.kd>.p-lv,.kd>.p-chart,.kd>.p-week,.kd>.p-stat,.kd>.p-lb{grid-column:1/-1}.kd>.p-last,.kd>.p-best{grid-column:span 1}
+.p-prof{order:1;min-height:0}.p-lv{order:2}.p-sw{order:3}.p-last{order:4}.p-best{order:5}.p-chart{order:6}.p-lb{order:7}.p-week{order:8}.p-stat{order:9}
+.kd>.p-prof{padding:11px 12px}.p-prof .motto,.hwave{display:none}.gtop{align-items:center}.kav{flex:1;min-width:0}.kav .av{width:40px;height:40px;border-radius:50%}.kav .who{display:block}.kav .hi{font-size:11px}.kav b{display:inline;margin-right:8px;font-size:16px}.kav .who>div{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.kav .who>.kmu{font-size:11px}.clk b{padding:5px 9px;font-size:12px}.clk span{font-size:10px;margin-top:3px}
+.pn2 .lb{font-size:11.5px!important}.kring svg{width:92px;height:92px}.p-best .kbig{margin:auto 0 0;font-size:48px}.bars{height:104px}
+.kgl h1{font-size:40px}}
+@media(max-width:900px){.kd>.p-sw{grid-column:1/-1}}
+.p-last{display:flex;flex-direction:column}.p-last .kring{margin:auto 0}
+@media(max-width:767px){.p-last .kring{margin:auto}}
+</style></head><body><div class="amb"><i></i><i></i><i></i></div><div id="bar"><i></i></div><section class="scr" id="s-auth">
+<canvas id="aur" aria-hidden="true"></canvas>
+<div class="kgl"><i class="dt"></i><i class="dt"></i><i class="dt"></i><i class="dt"></i>
+<div class="kbrand">dev.KAGERO</div><h1 id="kT">Вхід</h1><div class="mu" id="kS">З поверненням. Увійдіть у свій акаунт.</div>
+<div class="ksw"><button class="on" data-m="in">Вхід</button><button data-m="up">Реєстрація</button></div>
+<div class="kf"><label for="kn">НІКНЕЙМ (ЛОГІН)</label><input id="kn" autocomplete="username" maxlength="20" placeholder="Нікнейм (Логін)"><span class="kic"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="8" r="4.2"/><path d="M4 21c.8-4.4 4-6.4 8-6.4s7.2 2 8 6.4"/></svg></span></div>
+<div class="kf"><label for="kp">ПАРОЛЬ</label><input id="kp" type="password" autocomplete="current-password" placeholder="Пароль"><button type="button" id="keye" aria-label="Показати пароль"></button></div>
+<label class="krem"><input type="checkbox" id="krem" checked><span>Запам’ятати мене</span></label><div class="kmsg" id="kmsg" role="alert"></div><button class="kgo" id="kgo">Увійти</button><p class="kalt"><span id="kaltT">Немає акаунта?</span> <button type="button" id="kaltB">Зареєструватися</button></p></div></section>
+
+<section class="scr" id="s-hub"><div class="kw"><div class="ktop"><div><div class="kbrand">dev.KAGERO</div><h2 id="kgreet" style="margin:6px 0 0;font-size:28px"></h2></div><button class="kbtn" id="klogout">Вийти</button></div><p class="ioshint" id="ioshint" hidden>Щоб прибрати адресний рядок на iPhone: «Поділитися» → «На початковий екран», потім відкрийте з іконки.</p>
+<div class="kgrid">
+<div class="kportal klock"><span class="kbadge">СКОРО / COMING SOON</span><span class="tag">// 01 · KAGERO STORE</span><h3>МАГАЗИН</h3><p>Цифрові продукти, інструменти та ресурси від dev.KAGERO. Розділ ще у розробці.</p></div>
+<button class="kportal" id="kiq"><svg class="art" viewBox="0 0 200 120"><defs><linearGradient id="kg9" x1="0" x2="1"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#A78BFA"/></linearGradient></defs><path d="M5 95C30 90 40 50 70 58S110 100 135 60 175 20 195 30" fill="none" stroke="url(#kg9)" stroke-width="3" stroke-linecap="round" style="filter:drop-shadow(0 0 8px #38BDF8)"/><circle cx="135" cy="60" r="4" fill="#38BDF8"/><circle cx="195" cy="30" r="4" fill="#A78BFA"/></svg><span class="tag">// 02 · NEURAL ANALYTICS</span><h3>IQ TEST</h3><p>Два рівні: 60 і 45 завдань, когнітивний профіль, глобальний рейтинг. Відкрити дашборд →</p></button></div></div></section>
+
+<section class="scr" id="s-dash"><nav class="rail" aria-label="Навігація"><button type="button" data-nav="home" title="Хаб"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg><span>Хаб</span></button><button type="button" data-nav="p-lv" title="Тести"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg><span>Тести</span></button><button type="button" data-nav="p-chart" title="Динаміка"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16"/><path d="M5 15l4.5-5 3.5 3 6-7"/></svg><span>Динаміка</span></button><button type="button" data-nav="p-lb" title="Рейтинг"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v5a4 4 0 01-8 0z"/><path d="M8 6H4c0 3 1.5 4.5 4 4.5M16 6h4c0 3-1.5 4.5-4 4.5M12 13v4M8 20h8"/></svg><span>Рейтинг</span></button><button type="button" data-nav="out" title="Вийти"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h5v16h-5"/><path d="M4 12h11M11 8l4 4-4 4"/></svg><span>Вийти</span></button></nav><div class="kw"><div class="ktop"><button class="kbtn" id="kback">← Назад до проєктів</button><span class="kbrand">IQ · NEURAL ANALYTICS</span></div><div class="kd" id="kd"></div></div></section>
+
+<div id="ktoast"></div>
+<main id="s-test" class="scr"><div class="hd"><span id="code">SYS://IQ-60</span><span id="tm">00:00</span></div><section class="card" id="card"></section><div class="ft" id="ftw"></div></main>
+<script>
+const R=n=>Math.random()*n|0,shuf=a=>a.map(x=>[Math.random(),x]).sort((p,q)=>p[0]-q[0]).map(p=>p[1]),$=s=>document.querySelector(s),K=o=>JSON.stringify(o);
+/* ===== ГРАФІКА ===== */
+const P={0:"30,20 50,20 50,60 70,60 70,80 30,80",1:"50,20 80,75 20,75",3:"25,25 75,25 75,75 25,75",4:"42,20 58,20 58,42 80,42 80,58 58,58 58,80 42,80 42,58 20,58 20,42 42,42",5:"35,20 70,20 70,32 47,32 47,45 65,45 65,57 47,57 47,80 35,80",6:"50,15 85,50 50,85 15,50",7:"50,15 80,32 80,68 50,85 20,68 20,32"};
+const LS=[[15,30,85,30],[15,70,85,70],[30,15,30,85],[70,15,70,85],[20,20,80,80],[80,20,20,80]];
+const one=(k,r,f,s,m,c,x,y)=>{const o=c||'#9fd8ff',fl=f==1?o:f==2?o+'55':'none',a=`fill="${fl}" stroke="${o}" stroke-width="3" stroke-linejoin="round"`;return `<g transform="translate(${x} ${y}) rotate(${r}) scale(${m?-s:s} ${s}) translate(-50 -50)">`+(k==2?`<circle cx="50" cy="50" r="30" ${a}/>`:`<polygon points="${P[k]}" ${a}/>`)+'</g>'};
+const cell=(p,ox=0,oy=0)=>{const n=p.n||1,s=(p.s||1)*(n>1?.5:1);let g='';for(let i=0;i<6;i++)if(((p.L||0)>>i)&1){const l=LS[i];g+=`<line x1="${ox+l[0]}" y1="${oy+l[1]}" x2="${ox+l[2]}" y2="${oy+l[3]}" stroke="#818CF8" stroke-width="3" stroke-linecap="round" opacity=".85"/>`}for(let i=0;i<n;i++)g+=one(p.k,p.r||0,p.f,s,p.m,p.c,ox+50+(i-(n-1)/2)*32,oy+50);return g};
+const svg=(g,w,h=w)=>`<svg viewBox="0 0 ${w} ${h}">${g}</svg>`,S=p=>svg(cell(p),100);
+/* ===== ВАРІАНТИ ВІДПОВІДЕЙ ДЛЯ МАТРИЦЬ ===== */
+const MUT=[s=>({...s,f:((s.f||0)+1+R(2))%3}),s=>[0,1,5].includes(s.k)?{...s,r:((s.r||0)+90*(1+R(3)))%360}:0,s=>({...s,n:(s.n||1)%3+1}),s=>[0,5].includes(s.k)?{...s,m:s.m?0:1}:0,s=>({...s,s:(s.s||1)*(R(2)?1.3:.75)}),s=>s.L!=null?{...s,L:s.L^(1<<R(6))}:0,s=>s.L!=null?{...s,L:s.L^(1<<R(6))^(1<<R(6))}:0,s=>({...s,k:[1,3,2,6][R(4)]})];
+function vopts(c,N=6){c={...c,r:(c.r||0)%360};const out=[K(c)];let g=0;while(out.length<N&&g++<400){const v=MUT[R(MUT.length)](c);if(v&&!out.includes(K(v)))out.push(K(v))}const o=shuf(out);return{o:o.map(k=>S(JSON.parse(k))),a:o.indexOf(K(c))}}
+const Gv=(c,vis,q,e)=>{const x=vopts(c);return{ty:'g',q,vis,o:x.o,a:x.a,e}};
+const MX=(fn,e)=>{let g='';for(let i=0;i<3;i++)for(let j=0;j<3;j++){const x=j*110,y=i*110;g+=`<rect x="${x+2}" y="${y+2}" width="96" height="96" rx="8" class="fr"/>`+(i+j<4?cell(fn(i,j),x,y):`<text x="${x+50}" y="${y+66}" class="qm">?</text>`)}return Gv(fn(2,2),`<div class="vis" style="max-width:360px;margin-left:auto;margin-right:auto">${svg(g,320)}</div>`,'Яка фігура має бути в порожній клітинці? Врахуйте всі правила одночасно.',e)};
+const SQ=(fn,e)=>{let g='';for(let t=0;t<4;t++)g+=`<rect x="${t*110+2}" y="2" width="96" height="96" rx="8" class="fr"/>`+cell(fn(t),t*110,0);g+=`<rect x="442" y="2" width="96" height="96" rx="8" class="fr"/><text x="490" y="66" class="qm">?</text>`;return Gv(fn(4),`<div class="vis">${svg(g,540,100)}</div>`,'Продовжте послідовність: яка фігура має стояти п’ятою?',e)};
+const MR=(k,r0,e)=>{const rs=shuf([90,180,270]),cor={k,r:(r0+rs[0])%360},arr=shuf([cor,...shuf([0,90,180,270]).slice(0,3).map(r=>({k,r:(r0+r)%360,m:1}))]);return{ty:'g',q:'Яка фігура є повернутою (але не дзеркальною) копією зразка?',vis:`<div class="vis" style="width:150px;margin:0 auto 20px">${S({k,r:r0})}</div>`,o:arr.map(S),a:arr.indexOf(cor),e}};
+const OD=(k,e)=>{const rs=shuf([0,90,180,270]),mir={k,r:rs[3],m:1},arr=shuf([0,1,2].map(i=>({k,r:rs[i]})).concat([mir]));return{ty:'g',q:'Знайдіть зайву фігуру: три однакові (з точністю до повороту), одна — дзеркальна.',vis:'',o:arr.map(S),a:arr.indexOf(mir),e}};
+/* ===== КОРОТКІ КОНСТРУКТОРИ ===== */
+const C=(q,o,a,e)=>({ty:'c',q,o,a,e}),Y=(q,a,e)=>({ty:'y',q,a,e}),N=(q,a,e)=>({ty:'n',q,a,e});
+const stp='<div class="vis"><div class="stp"><b style="color:#ef4444">СИНІЙ</b><b style="color:#22d3ee">ЗЕЛЕНИЙ</b><b style="color:#a78bfa">ЧЕРВОНИЙ</b><b style="color:#4ade80">ПОМАРАНЧЕВИЙ</b></div></div>';
+const ST=(q,o,a,e)=>({ty:'s',q,vis:stp,o,a,e});
+/* ===== СПІЛЬНІ ГРАФІЧНІ ПОМІЧНИКИ ===== */
+const CY='#38BDF8',IN='#6366F1',VI='#A855F7',RO='#FB7185',IC='#9fd8ff';
+const V=(g,w=100,h=w,cls='')=>`<svg viewBox="0 0 ${w} ${h}"${cls?` class="${cls}"`:''}>${g}</svg>`;
+const vbox=(h,w=360)=>`<div class="vis" style="max-width:${w}px;margin-left:auto;margin-right:auto">${h}</div>`;
+const duo=a=>`<div class="vis duo">${a.map(([t,s])=>`<div>${s}<br>${t}</div>`).join('')}</div>`;
+/* варіанти: перший — правильний */
+const GX=(q,vis,list,e,t)=>{const o=shuf(list.map((s,i)=>[s,i]));return{ty:'g',q,t,vis,o:o.map(x=>x[0]),a:o.findIndex(x=>x[1]==0),e}};
+const frame=(x,y,s=96)=>`<rect x="${x+2}" y="${y+2}" width="${s}" height="${s}" rx="8" class="fr"/>`;
+const grid9=fn=>{let g='';for(let k=0;k<9;k++){const x=k%3*110,y=(k/3|0)*110;g+=frame(x,y)+(k<8?`<g transform="translate(${x} ${y})">${fn(k/3|0,k%3,k)}</g>`:`<text x="${x+50}" y="${y+66}" class="qm">?</text>`)}return vbox(V(g,320))};
+const seqRow=(fn,n=4)=>{let g='';for(let t=0;t<n;t++)g+=frame(t*110,0)+`<g transform="translate(${t*110} 0)">${fn(t)}</g>`;g+=frame(n*110,0)+`<text x="${n*110+50}" y="66" class="qm">?</text>`;return `<div class="vis">${V(g,n*110+100,100)}</div>`};
+const md8=v=>((v%8)+8)%8;
+const pol=(r,deg,cx=50,cy=50)=>[+(cx+r*Math.sin(deg*Math.PI/180)).toFixed(2),+(cy-r*Math.cos(deg*Math.PI/180)).toFixed(2)];
+/* кільце з 8 позицій */
+const ringG=(a,b,s)=>{let g='<circle cx="50" cy="50" r="34" fill="none" stroke="rgba(255,255,255,.18)"/>';for(let i=0;i<8;i++){const[x,y]=pol(34,i*45);g+=`<circle cx="${x}" cy="${y}" r="2" fill="rgba(255,255,255,.3)"/>`}
+const[ax,ay]=pol(34,a*45),[bx,by]=pol(34,b*45);g+=`<circle cx="${ax}" cy="${ay}" r="8" fill="${CY}"/><circle cx="${bx}" cy="${by}" r="8" fill="#0b0f18" stroke="${VI}" stroke-width="3.5"/>`;
+if(s!=null){const[x,y]=pol(19,s*45);g+=`<rect x="${x-6}" y="${y-6}" width="12" height="12" rx="2" fill="${RO}"/>`}return g};
+/* квадратне поле n×n: cells = {індекс:колір} */
+const pg=(cells,n=4)=>{const s=96/n;let g='';for(let i=0;i<n*n;i++)g+=`<rect x="${2+i%n*s+1}" y="${2+(i/n|0)*s+1}" width="${s-2}" height="${s-2}" rx="3" fill="${cells[i]||'rgba(255,255,255,.02)'}" stroke="rgba(159,216,255,.4)"/>`;return g};
+const tf=(c,f,n=4)=>{const o={};for(const k in c){const[x,y]=f(k%n,k/n|0,n-1);o[y*n+x]=c[k]}return o};
+const rot90=(x,y,m)=>[m-y,x],mirH=(x,y,m)=>[m-x,y],trp=(x,y)=>[y,x],antiT=(x,y,m)=>[m-y,m-x];
+/* ===== МОДУЛІ ПАМ’ЯТІ ===== */
+const PAL=[['червоний','#ef4444'],['синій','#3b82f6'],['зелений','#22c55e'],['фіолетовий','#a855f7'],['помаранчевий','#fb923c'],['блакитний','#22d3ee']],NM={1:'трикутник',2:'коло',3:'квадрат',4:'хрест',6:'ромб',7:'шестикутник'};
+const mkSet=t=>{const ks=shuf([1,2,3,4,6,7]),ds=shuf([1,2,3,4,5,6,7,8,9]),cs=shuf(PAL);let a=0,b=0;const f=t.map((x,i)=>x=='S'?{t:x,k:ks[a++],c:cs[i][1],cn:cs[i][0]}:{t:x,d:ds[b++],c:cs[i][1],cn:cs[i][0]});f.html=svg(f.map((p,j)=>p.t=='S'?cell({k:p.k,f:1,c:p.c,s:.9},j*100,0):`<text x="${j*100+50}" y="74" text-anchor="middle" font-size="68" font-weight="700" font-family="Space Grotesk,sans-serif" fill="${p.c}">${p.d}</text>`).join(''),f.length*100,100);f.txt=f.map(p=>(p.t=='S'?NM[p.k]:'цифра '+p.d)+' ('+p.cn+')').join(', ');return f};
+let SETS=[];
+const newSets=()=>[mkSet('SSSSSS'.split('')),mkSet('DDDDD'.split('')),mkSet(shuf('SSSDDD'.split(''))),mkSet('SSSSSS'.split(''))];
+const mc=(si,q,pool,cr,ex)=>{const s=SETS[si],o=shuf(shuf(pool.filter(x=>x!=cr)).slice(0,3).concat(cr));return{ty:'c',ck:1,q,o,a:o.indexOf(cr),e:'Порядок зліва направо: '+s.txt+'.',ar:`<div class="vis">${s.html}</div>`}};
+const CN=PAL.map(x=>x[0]);
+const MC0=()=>{const p=SETS[0].find(x=>x.k==6);return mc(0,'Блок запам’ятовування: якого кольору був ромб?',CN,p.cn)};
+const MC1=()=>{const f=SETS[1],p=f[2],cr=`${p.d} — ${p.cn}`;return mc(1,'Блок запам’ятовування: яка цифра стояла третьою зліва та якого вона була кольору?',[cr,`${f[1].d} — ${p.cn}`,`${p.d} — ${f[3].cn}`,`${f[3].d} — ${f[4].cn}`],cr)};
+const MC2=()=>{const p=SETS[2].find(x=>x.t=='D');return mc(2,`Блок запам’ятовування: якого кольору була цифра ${p.d}?`,CN,p.cn)};
+const MC3=()=>{const f=SETS[3],p=f[4],cr=`${NM[p.k]} — ${p.cn}`;return mc(3,'Блок запам’ятовування: яка фігура була другою справа та якого вона була кольору?',[cr,`${NM[f[3].k]} — ${p.cn}`,`${NM[p.k]} — ${f[3].cn}`,`${NM[f[5].k]} — ${f[5].cn}`],cr)};
+/* ===== ЕТАП I: ЛОГІКА ТА ВІЗУАЛЬНЕ СПРИЙНЯТТЯ ===== */
+/* набори ліній: кожен трапляється в кожному рядку й стовпці рівно один раз */
+const LSET=[3,12,48],LL=k=>LSET[k%3];
+const N6=[[1,1,2],[2,1,3],[1,2,3]],F6=[[0,1,2],[1,2,0],[2,0,1]],N7=[[3,1,2],[2,1,1],[3,2,1]];
+function buildL1(){SETS=newSets();
+const PER9=[0,1,2,5,8,7,6,3];
+const S1=[
+MX((i,j)=>({k:5,n:j+1,r:90*i,f:(i+j)%3}),'Три правила одночасно: кількість копій росте по стовпцях (1–3), поворот росте по рядках (0°, 90°, 180°), заливка циклічна по діагоналі. В кутку: 3 копії, поворот 180°, суцільна заливка.'),
+SQ(t=>({k:5,r:90*t,n:t%3+1,f:1}),'Поворот на 90° за крок і кількість копій циклічна (1–2–3). П’ятий крок: поворот 360° = 0° і 2 копії.'),
+MX((i,j)=>({k:[0,5,1][(i+j)%3],r:90*j,n:i+1,f:1}),'Форма йде діагональним циклом (Г → F → трикутник), стовпець додає поворот 90°, рядок — кількість копій. В кутку: F, поворот 180°, 3 копії.'),
+(()=>{const f=t=>{const a=PER9[(t*(t+1)/2)%8],b=PER9[((4-2*t)%8+8)%8];return pg({4:IN,[a]:CY,[b]:VI},3)};const P8=(a,b)=>pg({4:IN,[PER9[a]]:CY,[PER9[b]]:VI},3);
+return GX('Два квадрати рухаються по краю поля навколо нерухомого центру. Яким буде п’ятий кадр?',seqRow(f),[P8(2,4),P8(1,4),P8(2,6),P8(4,2),P8(3,4),P8(2,2)].map(x=>V(x)),'Рахуємо крайні клітинки за годинниковою. Блакитний квадрат іде за стрілкою на 1, 2, 3, 4 клітинки. Фіолетовий щоразу відступає на 2 клітинки проти стрілки.','Рух квадратів по краю')})(),
+MX((i,j)=>({k:[1,3,6][i],f:[0,2,1][j],L:LL(i+2*j)}),'Форма залежить від рядка (трикутник, квадрат, ромб), заливка — від стовпця (контур, напівпрозора, суцільна). Три пари ліній (горизонтальні, вертикальні, діагональні) трапляються в кожному рядку й стовпці по одному разу. В кутку: ромб, суцільна заливка, дві горизонталі.'),
+MR(5,90,'Обертання зберігає «руку» фігури; дзеркальні копії неможливо сумістити поворотом. Стежте за положенням перекладин літери F.'),
+MX((i,j)=>({k:5,r:90*(i+j),L:LL(2*i+j),f:1}),'Літера F повертається на 90° з кожним кроком по рядку та стовпцю (в кутку 360° = 0°). Кожна пара ліній трапляється в рядку й стовпці по одному разу.'),
+MC0(),
+(()=>{const c={0:CY,1:CY,2:CY,6:CY,10:VI,11:VI,12:CY};const m=tf(c,mirH),g=tf(m,rot90);
+return GX('Зразок спочатку віддзеркалили зліва направо, а потім повернули на 90° за годинниковою стрілкою. Що вийшло?',`<div class="vis" style="width:170px;margin:0 auto 20px">${V(pg(c))}</div>`,[g,m,tf(c,rot90),tf(tf(c,rot90),mirH),tf(g,rot90),tf(g,mirH)].map(x=>V(pg(x))),'Дійте по черзі: спершу ліва й права сторони міняються місцями, потім весь результат повертається на чверть оберту за стрілкою.','Віддзеркалення та поворот')})(),
+MX((i,j)=>({k:[3,2,6][j],n:i+1,f:(2*i+j)%3}),'Форма залежить від стовпця (квадрат, коло, ромб), кількість — від рядка, заливка — (2·рядок + стовпець) mod 3. В кутку: 3 ромби з контурною заливкою.'),
+SQ(t=>({k:[5,0][t%2],r:90*t,n:t%3+1,f:1}),'Фігури F і Г чергуються, поворот росте на 90°, кількість копій циклічна 1–2–3. П’ятий крок: F, 0°, 2 копії.'),
+OD(5,'Три фігури — одна й та сама «F» у різних поворотах, зайва — її дзеркальне відображення.'),
+MX((i,j)=>({k:[1,3,6][i],n:N6[i][j],f:F6[i][j]}),'Форма — за рядком; у третьому стовпці кількість = сума перших двох; кожна з трьох заливок трапляється в рядку й стовпці один раз. В кутку: 3 ромби, суцільна заливка.'),
+MX((i,j)=>({k:5,n:N7[i][j],r:90*i,L:LL(i+j)}),'F повернута на 90°×рядок; у третьому стовпці кількість = різниця перших двох; кожна пара ліній трапляється в рядку й стовпці один раз. В кутку: одна F, поворот 180°.'),
+MR(0,180,'Подумки повертаємо зразок: у правильного варіанту вигин спрямований так само, як у зразка, в інших — відображений.'),
+(()=>{const A=(i,j)=>md8(j*(i+1)+i),B=(i,j)=>md8(6-2*j+i);
+return GX('У кожному рядку маркери рухаються по колу з однаковим кроком. Яка клітинка пропущена?',grid9((i,j)=>ringG(A(i,j),B(i,j))),[[A(2,2),B(2,2)],[md8(A(2,2)-1),B(2,2)],[A(2,2),md8(B(2,2)+2)],[B(2,2),A(2,2)],[md8(A(2,2)+2),B(2,2)],[A(2,2),md8(B(2,2)-1)]].map(p=>V(ringG(...p))),'Крок блакитного кола залежить від рядка: 1, 2 і 3 позиції. Фіолетове кільце в усіх рядках рухається на 2 позиції проти стрілки.','Прогресія на колі')})(),
+MC1(),
+MX((i,j)=>({k:[1,3,2][i],s:.7+.25*j,f:(i+j)%3}),'Форма — за рядком (трикутник, квадрат, коло), розмір росте по стовпцях, заливка діагональна (i+j) mod 3. В кутку: найбільше коло з суцільною заливкою.'),
+SQ(t=>({k:0,r:45*t,s:.55+.1*t,f:t%3}),'Фігура росте, повертається на 45° і циклічно змінює заливку (контур, суцільна, напівпрозора). П’ятий крок: поворот 180°, найбільша, суцільна заливка.'),
+MX((i,j)=>({k:0,m:(i+j)%2,r:90*i,L:LL(i+2*j),f:1}),'«Г» повернута на 90°×рядок, дзеркальна, коли сума рядка й стовпця непарна; кожна пара ліній трапляється в рядку й стовпці один раз. В кутку: без дзеркала, поворот 180°.')];
+/* ===== ЕТАП II: АРИФМЕТИКА ТА КОГНІТИВНИЙ КОНТРОЛЬ ===== */
+const S2=[
+N('Обчисліть: 24 ÷ 4 × (3 − 1) + 2³ = ?',20,'24 ÷ 4 = 6; 6 × 2 = 12; 2³ = 8; 12 + 8 = 20.'),
+N('Скільки буде 15% від 240 плюс 35% від 180 мінус 12,5% від 96?',87,'36 + 63 − 12 = 87.'),
+N('Продовжте ряд: 2, 3, 5, 9, 17, 33, ?',65,'Різниці подвоюються: +1, +2, +4, +8, +16, далі +32 → 65.'),
+N('Продовжте ряд: 2, 6, 7, 21, 22, 66, ?',67,'Операції чергуються: ×3, +1. Після 66 іде 66 + 1 = 67.'),
+N('Продовжте ряд: 4, 6, 9, 13, 18, 24, ?',31,'Різниці 2, 3, 4, 5, 6, далі 7: 24 + 7 = 31.'),
+N('Ручка й зошит коштують разом 55 грн. Ручка дорожча за зошит на 50 грн. Скільки гривень коштує зошит?',2.5,'Зошит x, ручка x + 50: 2x + 50 = 55, x = 2,5 грн.'),
+N('5 верстатів за 5 хвилин виготовляють 5 деталей. За скільки хвилин 100 верстатів виготовлять 100 деталей?',5,'Один верстат робить деталь за 5 хвилин, тому 100 верстатів зроблять 100 деталей теж за 5 хвилин.'),
+N('Площа ряски на озері щодня подвоюється; одна ділянка ряски заростила б озеро за 30 днів. За скільки днів озеро заросте, якщо спочатку було 4 такі ділянки?',28,'4 ділянки — це два подвоєння наперед (4 = 2²), тож потрібно на 2 дні менше: 28.'),
+C('Ціна зросла на 25%, потім знизилась на 20%, потім зросла на 10%. Скільки це від початкової ціни?',['100%','110%','105%','115%'],1,'1,25 × 0,8 = 1,0; 1,0 × 1,1 = 1,1, тобто 110%.'),
+MC2(),
+ST('Яким кольором написано слово, що позначає колір трави?',['червоним','блакитним','фіолетовим','зеленим'],1,'Слово «ЗЕЛЕНИЙ» написано блакитним кольором; значення слова треба ігнорувати.'),
+N('7 − 3 × 2 + 8 ÷ 4 × 3 − 2² = ?',3,'7 − 6 + 6 − 4 = 3.'),
+C('Лікар призначив 4 таблетки: приймати кожні 45 хвилин. Скільки часу мине від прийому першої до прийому останньої таблетки?',['3 години','2 години 15 хвилин','2 години 30 хвилин','1 година 45 хвилин'],1,'Перша — в момент 0, потім 45, 90 і 135 хвилин: це 2 год 15 хв.'),
+N('Скільки разів на добу годинна й хвилинна стрілки збігаються?',22,'За 12 годин вони збігаються 11 разів, отже за добу — 22.'),
+N('Двоє батьків і двоє синів з’їли 3 яйця, кожному дісталося по одному. Яка мінімальна кількість людей була?',3,'Дід, батько і син: батько одночасно є сином.'),
+N('Товар коштував 1000 грн. Знижка 30%, потім ще 20% від нової ціни, потім додали ПДВ 10%. Яка підсумкова ціна в гривнях?',616,'1000 × 0,7 = 700; 700 × 0,8 = 560; 560 × 1,1 = 616.'),
+ST('Яке слово написано зеленим кольором?',['СИНІЙ','ЗЕЛЕНИЙ','ЧЕРВОНИЙ','ПОМАРАНЧЕВИЙ'],3,'Зеленим написано слово «ПОМАРАНЧЕВИЙ» — значення слів відволікає.'),
+Y('Число 143 є простим.',1,'143 = 11 × 13.'),
+Y('Якщо двічі підкинути монету, ймовірність хоча б одного орла дорівнює 3/4.',0,'З чотирьох рівноймовірних результатів лише один (дві решки) не містить орла: 3/4.'),
+C('Скільки місяців у році мають 28 днів?',['1','2','6','12'],3,'У кожному місяці є 28 днів — пастка в слові «мають».')];
+
+/* ===== ЕТАП III: АБСТРАКТНЕ МИСЛЕННЯ ТА ПАМ’ЯТЬ ===== */
+const S3=[
+C('Лікар : діагноз = суддя : ?',['вирок','зал','закон','мантія'],0,'Фахівець і підсумок його роботи.'),
+C('Ліс : дерево = флот : ?',['море','корабель','порт','капітан'],1,'Ціле і його елемент.'),
+C('Тепло : спека = радість : ?',['ейфорія','сміх','сум','усмішка'],0,'Стан і його крайній ступінь.'),
+Y('Усі A є B, і деякі B є C. Чи обов’язково деякі A є C?',1,'Перетин B і C може зовсім не торкатися A.'),
+Y('Жодне X не є Y, а всі Z є X. Чи вірно, що жодне Z не є Y?',0,'Z повністю всередині X, а X з Y не перетинається.'),
+C('Яке слово зайве: скрипка, віолончель, арфа, флейта?',['скрипка','віолончель','арфа','флейта'],3,'Решта — струнні інструменти, флейта — духовий.'),
+N('Продовжте ряд: 1, 3, 7, 15, 31, ?',63,'Кожне число — подвоєне попереднє плюс 1: 31 × 2 + 1 = 63.'),
+MC3(),
+N('Продовжте ряд: 1, 4, 10, 22, 46, ?',94,'Кожне число — подвоєне попереднє плюс 2: 46 × 2 + 2 = 94.'),
+C('Ганна старша за Бориса, Борис старший за Віру, Віра старша за Гліба, а Дмитро молодший за Ганну, але старший за Бориса. Хто третій за віком (від найстаршого)?',['Ганна','Дмитро','Борис','Віра'],2,'Порядок: Ганна, Дмитро, Борис, Віра, Гліб.'),
+N('Знайдіть число: (2, 3, 7), (4, 5, 21), (6, 7, ?)',43,'Третє число = перше × друге + 1: 6 × 7 + 1 = 43.'),
+Y('Усі галасливі люди активні, Іван неактивний. Чи вірно, що Іван не галасливий?',0,'Якби Іван був галасливим, він був би активним — суперечність.'),
+C('Сила : ньютон = енергія : ?',['джоуль','ват','вольт','паскаль'],0,'Величина і одиниця її вимірювання.'),
+C('Брехня : правда = пітьма : ?',['ніч','світло','тінь','сон'],1,'Пара антонімів.'),
+C('Є три коробки з написами «яблука», «апельсини» і «суміш». Усі написи хибні. Скільки фруктів треба дістати, щоб правильно підписати всі коробки?',['1','2','3','це неможливо'],0,'Достатньо дістати один фрукт із коробки «суміш»: вона точно однорідна, решту відновлюємо за хибністю написів.'),
+N('Потяг їде з A в B зі швидкістю 60 км/год, а назад — 40 км/год. Яка середня швидкість (км/год) на всьому шляху?',48,'Середня гармонічна: 2·60·40 / (60 + 40) = 48.'),
+N('Скільки різних розстановок літер у слові «ЛОГІКА»?',720,'Усі 6 літер різні: 6! = 720.'),
+N('У клітці кролики та фазани: 35 голів і 94 ноги. Скільки кроликів?',12,'r + f = 35, 4r + 2f = 94 → 2r = 24, r = 12.'),
+N('Чому дорівнює сума цифр усіх чисел від 1 до 100 включно?',901,'Від 1 до 99 сума цифр 900 (кожна цифра 0–9 по 10 разів у розряді одиниць і десятків: 450 + 450), плюс 1 від числа 100.'),
+Y('Чи можна розкласти 10 апельсинів у 3 непорожні купки так, щоб у кожній було різне число?',0,'Так: 1 + 2 + 7 = 10.')];
+return[S1,S2,S3]}
+/* =====================================================================
+   РІВЕНЬ 2 (PRO / EXTREME) — 45 ПИТАНЬ
+   ===================================================================== */
+/* ---------- 1. СКЛАДАННЯ ПАПЕРУ ---------- */
+const clip=(P_,a,b,c)=>{const o=[];P_.forEach((p,i)=>{const q=P_[(i+1)%P_.length],f=v=>a*v[0]+b*v[1]-c,u=f(p),w=f(q);if(u<=1e-9)o.push(p);if(u*w<-1e-12){const t=u/(u-w);o.push([p[0]+(q[0]-p[0])*t,p[1]+(q[1]-p[1])*t])}});return o};
+const hole=h=>{const x=h.p[0]*96+2,y=h.p[1]*96+2;if(!h.tri)return`<circle cx="${x}" cy="${y}" r="6.5" fill="${CY}"/>`;return`<polygon points="${h.tri.map(([a,b])=>`${x+a*9},${y+b*9}`).join(' ')}" fill="${CY}"/>`};
+const sheet=hs=>V('<rect x="2" y="2" width="96" height="96" rx="3" fill="rgba(159,216,255,.07)" stroke="#9fd8ff" stroke-opacity=".6"/>'+hs.map(hole).join(''));
+const reflectH=(h,[a,b,c])=>{const k=(a*h.p[0]+b*h.p[1]-c)/(a*a+b*b),n={p:[h.p[0]-2*k*a,h.p[1]-2*k*b]};if(h.tri)n.tri=h.tri.map(([x,y])=>{const d=(a*x+b*y)/(a*a+b*b);return[x-2*d*a,y-2*d*b]});return n};
+const hk=h=>h.p.map(v=>v.toFixed(3))+(h.tri?'|'+h.tri.map(v=>v.map(z=>z.toFixed(0)).join()).sort().join(';'):'');
+const unfold=(folds,punch)=>{let hs=punch;[...folds].reverse().forEach(f=>{const m=new Map(hs.map(h=>[hk(h),h]));hs.forEach(h=>{const r=reflectH(h,f);m.set(hk(r),r)});hs=[...m.values()]});return hs};
+const foldSteps=(folds,punch)=>{let P_=[[0,0],[1,0],[1,1],[0,1]];const S_=a=>a.map(([x,y])=>`${2+x*96},${2+y*96}`).join(' ');const ghost='<rect x="2" y="2" width="96" height="96" fill="none" stroke="rgba(255,255,255,.14)" stroke-dasharray="2 4"/>';
+const steps=folds.map((f,i)=>{const kept=clip(P_,...f),gone=clip(P_,-f[0],-f[1],-f[2]);const cen=a=>a.reduce((s,p)=>[s[0]+p[0]/a.length,s[1]+p[1]/a.length],[0,0]);const g1=cen(gone),g2=cen(kept);
+const pts=[];kept.forEach(p=>{if(Math.abs(f[0]*p[0]+f[1]*p[1]-f[2])<1e-6)pts.push(p)});
+const ar=`<line x1="${2+g1[0]*96}" y1="${2+g1[1]*96}" x2="${2+g2[0]*96}" y2="${2+g2[1]*96}" stroke="${RO}" stroke-width="3"/><circle cx="${2+g2[0]*96}" cy="${2+g2[1]*96}" r="4.5" fill="${RO}"/>`;
+const s=V(ghost+`<polygon points="${S_(P_)}" fill="rgba(129,140,248,.22)" stroke="#9fd8ff"/><line x1="${2+pts[0][0]*96}" y1="${2+pts[0][1]*96}" x2="${2+pts[1][0]*96}" y2="${2+pts[1][1]*96}" stroke="#fff" stroke-width="3" stroke-dasharray="6 4"/>`+ar);P_=kept;return['Крок '+(i+1),s]});
+steps.push(['Отвори',V(ghost+`<polygon points="${S_(P_)}" fill="rgba(129,140,248,.22)" stroke="#9fd8ff"/>`+punch.map(hole).join(''))]);return duo(steps)};
+const FQ='Аркуш складають за кроками (червона лінія показує, яку частину куди перегинають), а потім пробивають отвори крізь усі шари. Як виглядатиме повністю розгорнутий аркуш?';
+function Fold1(){const folds=[[-1,0,-.5],[0,-1,-.5]];const T=[[-1,-1],[1,1],[-1,1]];const punch=[{p:[.625,.625],tri:T},{p:[.875,.875]}];const good=unfold(folds,punch),tris=good.filter(h=>h.tri),cir=good.filter(h=>!h.tri);
+const shift=punch[0].p;const moved=tris.map(h=>({p:h.p,tri:T}));
+const rotd=tris.map(h=>{const r=(h.p[0]<.5?1:0)+(h.p[1]<.5?2:0);let t=T;const turns=[0,1,3,2][r];for(let i=0;i<turns;i++)t=t.map(([x,y])=>[-y,x]);return{p:h.p,tri:t}});
+const swapC=cir.map(h=>({p:[h.p[0]<.5?.375:.625,h.p[1]<.5?.375:.625]}));
+const half=tris.map(h=>({p:h.p,tri:h.p[1]<.5?T.map(([x,y])=>[h.p[0]<.5?-x:x,y]):h.tri}));
+const inv=tris.map(h=>({p:h.p,tri:h.tri.map(([x,y])=>[-x,-y])}));
+return GX(FQ,foldSteps(folds,punch),[sheet(good),sheet([...moved,...cir]),sheet([...rotd,...cir]),sheet([...tris,...swapC]),sheet([...half,...cir]),sheet([...inv,...cir])],'Кожне розгортання — це дзеркальне відображення відносно лінії згину, у зворотному порядку. Тому трикутні отвори віддзеркалюються (а не просто копіюються), а круглі опиняються біля чотирьох кутів.','Складання паперу з фігурними отворами')}
+function Fold2(){const folds=[[1,0,.5],[0,1,.5],[-1,1,0]];const punch=[{p:[.375,.125]},{p:[.125,.125]}];const good=unfold(folds,punch);const H=a=>a.map(([x,y])=>({p:[(2*x+1)/8,(2*y+1)/8]}));
+const noDiag=unfold(folds.slice(0,2),punch);
+const w2=unfold(folds,[{p:[.375,.125]},{p:[.375,.375]}]);
+const w3=H([[0,0],[3,0],[0,3],[3,3],[1,1],[2,1],[1,2],[2,2]]);
+const w4=H([[0,0],[3,0],[0,3],[3,3],[0,1],[3,1],[0,2],[3,2]]);
+const w5=H([[0,0],[1,0],[2,0],[3,0],[0,1],[3,1],[0,2],[3,2],[0,3],[1,3],[2,3],[3,3],[1,1],[2,2]]);
+return GX(FQ,foldSteps(folds,punch),[sheet(good),sheet(noDiag),sheet(w2),sheet(w3),sheet(w4),sheet(w5)],'Спершу відобразіть отвори відносно діагонального згину (отвір, що лежить на самій діагоналі, не подвоюється), потім відносно горизонтального і вертикального. Виходить 12 отворів по периметру.','Потрійне складання паперу з діагоналлю')}
+/* ---------- 2. КУБИКИ ---------- */
+const SYM=[
+'<path d="M0-30L22-4H8V30H-8V-4H-22Z"/>',
+'<path d="M-16 30V-30H22L6-16L22-2H-8V30Z"/>',
+'<path d="M-28-28H28V-10H9V28H-9V-10H-28Z"/>',
+'<path d="M-28-28L28 28H-28Z"/>',
+'<path d="M-22-26H-6V10H24V26H-22Z"/><circle cx="15" cy="-15" r="9"/>',
+'<path d="M-28 4A28 28 0 0 1 28 4L14 4A14 14 0 0 0-14 4Z"/><rect x="-6" y="12" width="12" height="18"/>'];
+const SCOL=[CY,'#c4b5fd',IC,VI,RO,'#6ee7b7'];
+/* 0 верх, 1 ліва, 2 передня, 3 права, 4 задня, 5 нижня */
+const FACES=[{n:[0,1,0],u:[0,0,-1]},{n:[-1,0,0],u:[0,1,0]},{n:[0,0,1],u:[0,1,0]},{n:[1,0,0],u:[0,1,0]},{n:[0,0,-1],u:[0,1,0]},{n:[0,-1,0],u:[0,0,1]}].map((f,i)=>({...f,s:i}));
+const NETPOS=[[1,0],[0,1],[1,1],[2,1],[3,1],[1,2]];
+const netSvg=()=>V(NETPOS.map(([x,y],i)=>`<rect x="${x*80+2}" y="${y*80+2}" width="76" height="76" rx="6" class="fr" style="stroke:rgba(159,216,255,.55)"/><g transform="translate(${x*80+40} ${y*80+40}) scale(.85)" fill="${SCOL[i]}">${SYM[i]}</g>`).join(''),320,240);
+const cr=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+const RX=([x,y,z])=>[x,-z,y],RY=([x,y,z])=>[z,y,-x],RZ=([x,y,z])=>[y,-x,z]; /* RX: верх→вперед, RZ: верх→вправо */
+const turn=(c,R_)=>c.map(f=>({s:f.s,n:R_(f.n),u:R_(f.u)}));
+const ALL24=(()=>{const m=new Map(),q=[FACES],key=c=>K(c.map(f=>[f.s,f.n,f.u].join()).sort());m.set(key(FACES),FACES);while(q.length){const c=q.pop();[RX,RY,RZ].forEach(r=>{const d=turn(c,r),k=key(d);if(!m.has(k)){m.set(k,d);q.push(d)}})}return[...m.values()]})();
+const DIRS=[[0,1,0],[0,0,1],[1,0,0]];
+const view=c=>DIRS.map(d=>{const f=c.find(f=>f.n.join()==d.join());return{s:f.s,n:d,u:f.u.map(v=>v||0)}});
+const vkey=v=>v.map(f=>f.s+':'+f.u.join()).join('|');
+const VALID=new Set(ALL24.map(c=>vkey(view(c))));
+const iso=([x,y,z])=>[(x-z)*.866*30,(-y+(x+z)*.5)*30];
+const cubeSvg=v=>V(v.map((f,i)=>{const r=cr(f.u,f.n),at=(a,b)=>iso([0,1,2].map(k=>f.n[k]+a*r[k]+b*f.u[k])),o=at(0,0),X=at(1,0),Y=at(0,-1);
+return`<polygon points="${[[-1,1],[1,1],[1,-1],[-1,-1]].map(p=>at(...p).join()).join(' ')}" fill="${['#1d2b45','#141c30','#0f1526'][i]}" stroke="#9fd8ff" stroke-width="1.5" stroke-linejoin="round"/><g transform="matrix(${[(X[0]-o[0])/40,(X[1]-o[1])/40,(Y[0]-o[0])/40,(Y[1]-o[1])/40,o[0],o[1]].map(n=>n.toFixed(4)).join(' ')})" fill="${SCOL[f.s]}">${SYM[f.s]}</g>`}).join(''),110,124).replace('0 0 110 124','-55 -62 110 124');
+const spin=(f,k)=>{let u=f.u;for(let i=0;i<k;i++)u=cr(f.n,u);return{...f,u:u.map(v=>v||0)}};
+const cubeWrong=(base,seed)=>{const out=[],seen=new Set([vkey(base)]);const add=v=>{const k=vkey(v);if(!VALID.has(k)&&!seen.has(k)){seen.add(k);out.push(v)}};
+add(base.map((f,i)=>i==0?spin(f,1+seed%3):f));add(base.map((f,i)=>i==2?spin(f,2):f));add(base.map((f,i)=>i==1?spin(f,3):f));
+add([{...base[0],s:base[1].s},{...base[1],s:base[0].s},base[2]]);add([base[0],{...base[1],s:5-0==base[1].s?0:[5,3,4,1,2,0][base[2].s]},base[2]]);
+add([{...base[0],s:base[2].s},{...base[1],s:base[0].s},{...base[2],s:base[1].s}]);add([base[0],base[1],spin(base[2],1)]);return out.slice(0,5)};
+function Cube(idx,seed){const v=view(ALL24[idx]);return GX('Який із кубиків можна скласти з цієї розгортки? Враховуйте і порядок граней, і поворот кожного символу.',vbox(netSvg(),340),[v,...cubeWrong(v,seed)].map(cubeSvg),'Перевіряйте три видимі грані парами: які з них сусідні в розгортці та куди «дивиться» кожен символ відносно спільного ребра. Протилежні грані ніколи не видно одночасно, а поворот символу має збігатися. Лише один варіант відповідає справжньому повороту куба.','Куб із розгортки №'+(seed+1))}
+function Dice(){const moves=[RZ,RX,c=>RZ(RZ(RZ(c))),RX,RZ];let c=FACES;moves.forEach(m=>c=turn(c,m));const v=view(c);
+const path=[[0,0],[1,0],[1,1],[0,1],[0,2],[1,2]];let g='';for(let y=0;y<3;y++)for(let x=0;x<3;x++)g+=`<rect x="${x*60+2}" y="${y*60+2}" width="56" height="56" rx="6" class="fr"/>`;
+g+=`<polyline points="${path.map(([x,y])=>`${x*60+30},${y*60+30}`).join(' ')}" fill="none" stroke="${CY}" stroke-width="3" stroke-dasharray="6 4"/>`+path.map(([x,y],i)=>`<circle cx="${x*60+30}" cy="${y*60+30}" r="12" fill="#0b0f18" stroke="${i==5?RO:CY}" stroke-width="2.5"/><text x="${x*60+30}" y="${y*60+35}" text-anchor="middle" fill="#fff" font-size="13" font-family="JetBrains Mono,monospace">${i}</text>`).join('');
+return GX('Кубик стоїть у клітинці 0 і перекочується через ребро по маршруту 0 → 5 (вид на поле зверху; низ малюнка — ближче до вас). Як виглядатиме кубик у клітинці 5? Показано ті самі три сторони: верхню, передню (ліворуч) і праву.',duo([['Старт',cubeSvg(view(FACES))],['Розгортка',netSvg()],['Маршрут',V(g,180)]]),[v,...cubeWrong(v,1)].map(cubeSvg),'Кожен крок — поворот на 90° у напрямку руху. Кроки: вправо, на себе, вліво, на себе, вправо. Відстежуйте положення двох сусідніх граней: цього досить, щоб відновити всі інші.','Перекочування кубика')}
+/* ---------- 3. ШЕСТЕРНІ ---------- */
+const gear=(x,y,r,t,lbl,mark=0)=>{let d='';for(let i=0;i<t*4;i++){const rr=i%4<2?r:r-5,[a,b]=pol(rr,i*360/(t*4),x,y);d+=(i?'L':'M')+a+' '+b}const[mx,my]=pol(r-12,mark,x,y);return`<path d="${d}Z" fill="rgba(129,140,248,.16)" stroke="#9fd8ff" stroke-width="1.5"/><circle cx="${x}" cy="${y}" r="3" fill="#fff"/><circle cx="${mx}" cy="${my}" r="4.5" fill="${RO}"/><text x="${x}" y="${y+17}" text-anchor="middle" fill="#fff" font-size="11" font-family="JetBrains Mono,monospace">${lbl}</text>`};
+const dial=a=>{let g='<circle cx="50" cy="50" r="38" fill="rgba(129,140,248,.1)" stroke="#9fd8ff" stroke-width="2"/>';for(let i=0;i<12;i++){const[x,y]=pol(38,i*30),[u,w]=pol(32,i*30);g+=`<line x1="${x}" y1="${y}" x2="${u}" y2="${w}" stroke="#9fd8ff" stroke-width="${i%3?1:2.5}"/>`}const[x,y]=pol(25,a);return V(g+`<line x1="50" y1="50" x2="${x}" y2="${y}" stroke="rgba(255,255,255,.3)" stroke-dasharray="2 3"/><circle cx="${x}" cy="${y}" r="7" fill="${RO}"/>`)};
+function Gears(){const g=gear(48,70,42,12,'A·12')+gear(146,70,57,18,'B·18')+gear(232,70,30,8,'C·8')+`<line x1="232" y1="100" x2="232" y2="140" stroke="${VI}" stroke-width="3" stroke-dasharray="5 4"/><text x="224" y="142" text-anchor="end" fill="#c4b5fd" font-size="11">спільна вісь</text>`+gear(232,190,50,16,'D·16')+gear(138,190,39,12,'E·12');
+return GX('Числа — кількість зубців. C і D жорстко насаджені на одну вісь (на малюнку D показано нижче). Шестерню A повернули на 270° за годинниковою стрілкою. Де опиниться червона мітка шестерні E, яка спочатку була вгорі? (Поділка = 30°.)',vbox(V(g,300,250),380),[180,300,60,45,240,120].map(dial),'C: 270° × 12/8 = 405°, тобто за стрілкою (B — проміжна і на швидкість C не впливає). D повертається разом із C на 405°. D–E: E крутиться проти стрілки на 405° × 16/12 = 540°, тобто мітка опиняється внизу (180°). Пастка: рахувати треба повний кут 405°, а не залишок 45°.','Зубчаста передача зі спільною віссю')}
+/* ---------- 4. КІЛЬЦЕ З ТРЬОМА МАРКЕРАМИ ---------- */
+function Orbit(){const f=t=>[md8(3*t),md8(5-t),md8(2+t*(t+1)/2)];const[a,b,s]=f(8);
+return GX('Читайте матрицю як одну послідовність: зліва направо, рядок за рядком. Кожен маркер рухається за власним законом. Яка клітинка дев’ята?',grid9((i,j,k)=>ringG(...f(k))),[[a,b,s],[a,b,md8(s-1)],[a,md8(b+2),s],[md8(a+3),b,s],[a,s,b],[md8(a-1),b,md8(s+4)]].map(p=>V(ringG(...p))),'Блакитне коло: +3 позиції щоразу. Фіолетове кільце: −1 позиція. Рожевий квадрат: крок росте — +1, +2, +3, +4…','Орбітальна матриця')}
+/* ---------- 5. ДОДАВАННЯ КУТІВ ---------- */
+const hands=(L,S_)=>{const[a,b]=pol(34,L*45),[c,d]=pol(20,S_*45);let g='<circle cx="50" cy="50" r="40" fill="none" stroke="rgba(255,255,255,.16)"/>';for(let i=0;i<8;i++){const[x,y]=pol(40,i*45),[u,w]=pol(36,i*45);g+=`<line x1="${x}" y1="${y}" x2="${u}" y2="${w}" stroke="rgba(255,255,255,.4)" stroke-width="2"/>`}return g+`<line x1="50" y1="50" x2="${a}" y2="${b}" stroke="${CY}" stroke-width="4" stroke-linecap="round"/><circle cx="${a}" cy="${b}" r="5" fill="${CY}"/><line x1="50" y1="50" x2="${c}" y2="${d}" stroke="${VI}" stroke-width="7" stroke-linecap="round"/><circle cx="50" cy="50" r="4" fill="#fff"/>`};
+function Clocks(){const L=[[1,2],[3,3],[6,5]],S_=[[5,2],[1,3],[4,7]];const cellv=(i,j)=>j<2?[L[i][j],S_[i][j]]:[md8(L[i][0]+L[i][1]),md8(S_[i][0]-S_[i][1])];
+return GX('У кожному рядку третій циферблат утворюється з перших двох. Кожна стрілка має власне правило (кут рахуйте від «12 годин»). Який циферблат пропущено?',grid9((i,j)=>hands(...cellv(i,j))),[[3,5],[3,3],[5,5],[1,5],[3,6],[5,3]].map(p=>V(hands(...p))),'Рахуємо в кроках по 45° від верху. Довга стрілка: кути додаються. Коротка товста: від кута першої віднімається кут другої. Третій рядок: довга 6 + 5 = 11 → 3; коротка 4 − 7 = −3 → 5.','Матриця додавання кутів')}
+/* ---------- 6. ЧОТИРИ ПРАВИЛА ---------- */
+const shp=(k,r,fill,stroke)=>k==0?`<circle cx="50" cy="50" r="${r}" fill="${fill}" stroke="${stroke}" stroke-width="3"/>`:`<polygon points="${[[0,0,0],[45,135,225,315],[0,120,240]][k].map(a=>pol(k==1?r*1.18:r*1.28,a).join()).join(' ')}" fill="${fill}" stroke="${stroke}" stroke-width="3" stroke-linejoin="round"/>`;
+const quad=(o,i,c,t)=>{const[x,y]=[[15,15],[85,15],[85,85],[15,85]][c];let g=shp(o,32,'none','#9fd8ff')+shp(i,13,VI+'88',VI)+`<circle cx="${x}" cy="${y}" r="6" fill="${CY}"/>`;for(let n=0;n<t;n++)g+=`<rect x="${50-(t*10-4)/2+n*10}" y="89" width="6" height="9" rx="1.5" fill="${RO}"/>`;return g};
+function Layers(){const f=(i,j)=>[(i+j)%3,(i+2*j)%3,(3*i+j)%4,[[1,2,3],[2,1,2],[3,2,1]][i][j]];const a=f(2,2),m=(k,v)=>a.map((x,n)=>n==k?v:x);
+return GX('Чотири незалежні правила діють одночасно: зовнішня фігура, внутрішня фігура, синя точка та рожеві позначки. Яка клітинка пропущена?',grid9((i,j)=>quad(...f(i,j))),[a,m(0,(a[0]+1)%3),m(1,(a[1]+2)%3),m(2,(a[2]+3)%4),m(3,2),m(2,(a[2]+2)%4)].map(p=>V(quad(...p))),'Зовнішні та внутрішні фігури не повторюються в рядку і стовпці. Синя точка при читанні по рядках щоразу рухається на один кут за годинниковою. Кількість позначок = |номер рядка − номер стовпця| + 1.','Матриця з чотирма правилами')}
+/* ---------- 7. ПОВОРОТ ПОЛІМІНО ---------- */
+const POLY=[[0,0],[1,0],[1,1],[1,2],[2,2],[3,2],[3,1]];
+const poly=(cells,dot)=>{const mx=Math.max(...cells.map(c=>c[0])),my=Math.max(...cells.map(c=>c[1])),ox=50-(mx+1)*10,oy=50-(my+1)*10;return cells.map(([x,y],i)=>`<rect x="${ox+x*20}" y="${oy+y*20}" width="19" height="19" rx="3" fill="rgba(129,140,248,.45)" stroke="#9fd8ff" stroke-width="1.5"/>`+(i==dot?`<circle cx="${ox+x*20+9.5}" cy="${oy+y*20+9.5}" r="5.5" fill="${RO}"/>`:'')).join('')};
+const norm=c=>{const a=Math.min(...c.map(p=>p[0])),b=Math.min(...c.map(p=>p[1]));return c.map(([x,y])=>[x-a,y-b])};
+const rotP=(c,k)=>{for(let i=0;i<k;i++)c=norm(c.map(([x,y])=>[-y,x]));return c},mirP=c=>norm(c.map(([x,y])=>[-x,y]));
+function Poly(){const M=mirP(POLY);return GX('Який із варіантів — це зразок, лише повернутий у площині? Дзеркально перевертати не можна, а рожева мітка має залишитися на тому самому квадраті фігури.',`<div class="vis" style="width:170px;margin:0 auto 20px">${V(poly(POLY,1))}</div>`,[poly(rotP(POLY,3),1),poly(rotP(M,1),1),poly(rotP(M,3),1),poly(rotP(M,2),1),poly(rotP(POLY,2),3),poly(rotP(POLY,1),5)].map(s=>V(s)),'Три варіанти — дзеркальні копії, ще два повернуті правильно, але мітка переїхала на інший квадрат. Лише в одному збігаються і форма, і положення мітки.','Уявне обертання фігури з міткою')}
+/* ---------- 8. АНАЛОГІЯ ПЕРЕТВОРЕННЯ ---------- */
+const swapC=c=>{const o={};for(const k in c)o[k]=c[k]==CY?VI:CY;return o};
+function Analogy(){const A={0:CY,1:CY,2:CY,5:VI,9:VI,12:CY},A2={3:VI,6:CY,7:CY,8:VI,13:CY},Cc={1:VI,3:CY,4:VI,5:CY,10:CY,14:VI,15:CY};const T=c=>swapC(tf(c,trp));const good=T(Cc),moved={...good};const k0=Object.keys(moved)[0];const free=[...Array(16).keys()].find(i=>!(i in good)&&i>5);moved[free]=moved[k0];delete moved[k0];
+return GX('Обидві пари зліва перетворені за ОДНИМ і тим самим законом. Застосуйте його до C. Що буде замість «?»',duo([['A',V(pg(A))],['стало',V(pg(T(A)))],['B',V(pg(A2))],['стало',V(pg(T(A2)))],['C → ?',V(pg(Cc))]]),[good,tf(Cc,trp),swapC(tf(Cc,rot90)),swapC(tf(Cc,antiT)),swapC(tf(Cc,mirH)),moved].map(c=>V(pg(c))),'Закон: поле віддзеркалюється відносно головної діагоналі (з лівого верхнього кута в правий нижній), а кольори міняються місцями: блакитний ↔ фіолетовий.','Аналогія перетворень')}
+/* ---------- 9. МАРКЕРИ ПО ПЕРИМЕТРУ ---------- */
+const PER=[0,1,2,3,7,11,15,14,13,12,8,4];
+const perim=(a,b,c)=>V(pg({[PER[a]]:CY,[PER[b]]:VI,[PER[c]]:RO}));
+function Runners(){const f=t=>[t*(t+1)/2%12,((7-3*t)%12+12)%12,(9+5*t)%12];const[a,b,c]=f(4),p=v=>((v%12)+12)%12;
+return GX('Три маркери рухаються по зовнішньому периметру поля, кожен за своїм законом. Яким буде п’ятий кадр?',seqRow(t=>`<g>${pg({[PER[f(t)[0]]]:CY,[PER[f(t)[1]]]:VI,[PER[f(t)[2]]]:RO})}</g>`),[[a,b,c],[p(a-1),b,c],[a,p(b+6),c],[a,b,p(c+2)],[c,b,a],[a,p(b+1),p(c-1)]].map(x=>perim(...x)),'Рахуємо клітинки периметра за годинниковою. Блакитний: +1, +2, +3, +4. Фіолетовий: щоразу 3 клітинки проти стрілки. Рожевий: щоразу 5 клітинок за стрілкою.','Три маркери на периметрі')}
+/* ---------- 10. ПРОЄКЦІЇ ---------- */
+const plan=h=>{let g='';h.forEach((row,z)=>row.forEach((v,x)=>g+=`<rect x="${x*30+5}" y="${z*30+3}" width="28" height="28" rx="4" fill="rgba(129,140,248,${.08+v*.1})" stroke="#9fd8ff" stroke-opacity=".6"/><text x="${x*30+19}" y="${z*30+23}" text-anchor="middle" fill="#fff" font-size="16" font-weight="700" font-family="JetBrains Mono,monospace">${v}</text>`));return V(g+'<text x="50" y="104" text-anchor="middle" fill="#94A3B8" font-size="9">▼ перед</text>',100,108)};
+const sil=a=>{let g='';a.forEach((v,x)=>{for(let y=0;y<v;y++)g+=`<rect x="${x*28+9}" y="${84-y*24}" width="26" height="22" rx="3" fill="rgba(56,189,248,.35)" stroke="#9fd8ff"/>`});return V(g+'<line x1="4" y1="108" x2="96" y2="108" stroke="rgba(255,255,255,.4)"/>',100,112)};
+const FRONT=[3,2,4],RIGHT=[2,4,1];
+const proj=h=>[[0,1,2].map(x=>Math.max(h[0][x],h[1][x],h[2][x])),[2,1,0].map(z=>Math.max(...h[z]))];
+const PLANS=[[[1,0,1],[3,2,4],[2,1,0]],[[1,0,1],[2,1,0],[3,2,4]],[[3,0,1],[1,2,4],[0,2,1]],[[1,2,0],[3,1,3],[2,0,1]],[[0,1,1],[4,2,3],[1,0,2]],[[1,1,0],[3,2,4],[2,2,3]]];
+function Views(){return GX('Споруду з кубиків описано видом зверху: число — висота стовпчика. Вид спереду та вид справа показано нижче (справа дивимось так, що передній ряд опиняється ЛІВОРУЧ). Який план відповідає ОБОМ видам?',duo([['Спереду',sil(FRONT)],['Справа',sil(RIGHT)]]),PLANS.map(plan),'Вид спереду — найбільше число в кожному стовпці плану: 3, 2, 4. Вид справа — найбільше число в кожному рядку, читаючи від переднього ряду до заднього: 2, 4, 1. Обидві умови виконує лише один план.','Проєкції споруди з кубиків')}
+/* ---------- 11. КІЛЬЦЯ З РОЗРИВАМИ ---------- */
+const arc=(r,g,col)=>{const[a,b]=pol(r,g+28),[c,d]=pol(r,g-28);return`<path d="M${a} ${b}A${r} ${r} 0 1 1 ${c} ${d}" fill="none" stroke="${col}" stroke-width="6" stroke-linecap="round"/>`};
+const rings3=(a,b,c)=>arc(42,a,CY)+arc(28,b,IN)+arc(14,c,VI);
+function Rings(){const f=t=>[(45*t)%360,(((90-90*t)%360)+360)%360,(45+135*t)%360];const[a,b,c]=f(4),p=v=>(v+360)%360;
+return GX('Кожне кільце обертається зі своєю швидкістю та напрямком. Яким буде п’ятий кадр?',seqRow(t=>rings3(...f(t))),[[a,b,c],[a,p(b+180),c],[a,b,p(c-90)],[p(a-45),b,c],[a,p(c),p(b)],[p(a+45),b,p(c+45)]].map(x=>V(rings3(...x))),'Зовнішнє: +45° за крок. Середнє: −90° (проти стрілки). Внутрішнє: +135°. Відстежуйте положення кожного розриву окремо.','Три кільця з розривами')}
+/* ---------- 12. АРИФМЕТИЧНА МАТРИЦЯ ---------- */
+const ngon=(s,d)=>{let g=`<polygon points="${[...Array(s)].map((_,i)=>pol(44,i*360/s).join()).join(' ')}" fill="rgba(129,140,248,.1)" stroke="#9fd8ff" stroke-width="3" stroke-linejoin="round"/>`;const per=d>6?3:d>3?Math.ceil(d/2):d,rows=Math.ceil(d/per);for(let i=0;i<d;i++){const row=i/per|0,inRow=Math.min(per,d-row*per);g+=`<circle cx="${50+(i%per-(inRow-1)/2)*13}" cy="${50+(row-(rows-1)/2)*13}" r="4.5" fill="${CY}"/>`}return g};
+function Polys(){const T=[[[3,2],[4,2],[4,3]],[[4,3],[4,2],[5,5]],[[5,3],[4,3],[6,8]]];
+return GX('У кожному рядку третя клітинка обчислюється з перших двох. Кількість сторін і кількість точок мають різні правила. Що пропущено?',grid9((i,j)=>ngon(...T[i][j])),[[6,8],[6,6],[6,9],[7,8],[5,8],[7,6]].map(p=>V(ngon(...p))),'Сторони: перша + друга − 3 (5 + 4 − 3 = 6). Точки: перша × друга − 1 (3 × 3 − 1 = 8).','Арифметика фігур')}
+/* ---------- 13. СИМЕТРІЯ + ПОВОРОТ ---------- */
+function Mirror(){const c={0:CY,1:CY,6:VI,8:RO,12:CY,13:VI,19:RO,22:CY};const T=x=>tf(tf(tf(x,mirH,5),rot90,5),(a,b,m)=>[a,m-b],5);const good=T(c),mv={...good};const ks=Object.keys(mv),fr=[...Array(25).keys()].filter(i=>!(i in good));mv[fr[3]]=mv[ks[2]];delete mv[ks[2]];
+return GX('Зразок послідовно: 1) віддзеркалили зліва направо; 2) повернули на 90° за годинниковою; 3) віддзеркалили згори вниз. Який результат?',`<div class="vis" style="width:190px;margin:0 auto 20px">${V(pg(c,5))}</div>`,[good,tf(tf(tf(c,rot90,5),rot90,5),rot90,5),tf(tf(c,rot90,5),rot90,5),tf(c,trp,5),tf(c,antiT,5),mv].map(x=>V(pg(x,5))),'Виконуйте кроки по черзі для кожного кольорового квадрата. Хитрість: увесь ланцюг із трьох кроків дорівнює одному повороту на 90° за годинниковою.','Ланцюг симетрій')}
+const L2S1=()=>[Layers(),Rings(),Cube(7,0),Clocks(),Poly(),Fold1(),Polys(),Runners(),Views(),Analogy(),Orbit(),Dice(),Mirror(),Gears(),Fold2()];
+/* ===== ЕТАП II: ЕКСТРЕМАЛЬНА МАТЕМАТИКА (MathML) ===== */
+const mn=v=>`<mn>${v}</mn>`,mi=v=>`<mi>${v}</mi>`,mo=v=>`<mo>${v}</mo>`,mr=(...a)=>`<mrow>${a.join('')}</mrow>`;
+const par=(...a)=>mr(mo('('),...a,mo(')')),fr=(a,b)=>`<mfrac>${mr(a)}${mr(b)}</mfrac>`,sq=a=>`<msqrt>${a}</msqrt>`,rt=(a,k)=>`<mroot>${mr(a)}${mn(k)}</mroot>`;
+const pw=(a,b)=>`<msup>${mr(a)}${mr(b)}</msup>`,lg=(b,a)=>mr(`<msub><mi>log</mi>${mr(b)}</msub>`,a),sum=(lo,hi,a)=>mr(`<munderover><mo>∑</mo>${mr(lo)}${mr(hi)}</munderover>`,a),prd=(lo,hi,a)=>mr(`<munderover><mo>∏</mo>${mr(lo)}${mr(hi)}</munderover>`,a),lim=(v,to,a)=>mr(`<munder><mo>lim</mo>${mr(mi(v),mo('→'),to)}</munder>`,a);
+const eq=(v,from)=>mr(mi(v),mo('='),mn(from));
+const FX=(...l)=>`<div class="fx">${l.map(x=>`<math display="block">${mr(x)}</math>`).join('')}</div>`;
+const MQ=(t,lines,a,e,q='Обчисліть значення виразу:')=>({ty:'n',t,q,vis:FX(...lines),a,e});
+const CH=(t,s,a,e)=>({ty:'n',t,q:'Обчисліть, дотримуючись порядку дій:',vis:`<div class="fx chain">${s.replace(/\([^)]*\)/g,m=>'<span style="white-space:nowrap">'+m+'</span>')}</div>`,a,e});
+const ZEL='<div class="how"><b>ФОРМУЛА ЦЕЛЛЕРА</b><div class="code">h = (q + ⌊13·(m+1) / 5⌋ + K + ⌊K/4⌋ + ⌊J/4⌋ + 5·J) mod 7</div><p>q — число місяця; m — номер місяця (березень = 3 … грудень = 12; <u>січень = 13 і лютий = 14 ПОПЕРЕДНЬОГО року</u>); K — дві останні цифри року; J — перші дві цифри року; ⌊x⌋ — відкинути дробову частину; mod 7 — остача від ділення на 7.</p><p><b>h:</b> 0 — субота, 1 — неділя, 2 — понеділок, 3 — вівторок, 4 — середа, 5 — четвер, 6 — пʼятниця.</p></div>';
+const DAYS=['понеділок','вівторок','середа','четвер','пʼятниця','субота','неділя'];
+const WD=(date,a,e)=>({ty:'c',t:'День тижня: '+date,q:`Яким днем тижня було ${date} (за григоріанським календарем)?`,vis:ZEL,o:DAYS,a,e});
+const L2M=()=>({
+m1:MQ('Гігантська дужка зі степенем',[pw(par(fr(mr(sum(eq('k',1),mn(2026),pw(mi('k'),mn(5))),mo('+'),rt(mn(2187),7),mo('·'),lg(mn(5),mn(3125))),mr(sq(mr(pw(mn(17),mn(4)),mo('+'),mn(19))),mo('+'),lim('n',mi('∞'),fr(mn(8),mi('n'))),mo('+'),mn(41)))),mr(lg(mn(9),mn(81)),mo('−'),mn(2))),mr(mo('+'),lim('x',mn(3),fr(mr(pw(mi('x'),mn(2)),mo('−'),mn(9)),mr(mi('x'),mo('−'),mn(3)))))],7,'Показник: log₉81 − 2 = 0. Основа додатна, тому вся дужка = 1. Границя: (x − 3)(x + 3)/(x − 3) → 6. Разом 7.'),
+m2:MQ('Логарифм-пастка',[mr(par(sum(eq('n',1),mn(500),fr(mr(pw(mi('n'),mn(3)),mo('+'),mn(7)),sq(mr(mi('n'),mo('+'),mn(2))))),mo('+'),pw(mn(13),mn(9))),mo('·'),lg(mn(7),mn(1))),mr(mo('+'),rt(mn(216),3),mo('·'),sum(eq('k',1),mn(4),mi('k')))],60,'log₇1 = 0, тому весь перший рядок зникає. Далі ∛216 · (1+2+3+4) = 6 · 10 = 60.'),
+m3:MQ('Добуток із прихованим нулем',[mr(prd(eq('n',1),mn(60),par(pw(mi('n'),mn(2)),mo('−'),mn(49))),mo('·'),mn('987654')),mr(mo('+'),pw(mn(2),lg(mn(2),mn(17))),mo('+'),pw(mn(0),mn(2026)))],17,'У добутку є множник n = 7: 49 − 49 = 0, тож увесь добуток нульовий. 2^(log₂17) = 17, а 0²⁰²⁶ = 0.'),
+m4:MQ('Телескопічна сума',[mr(mn(100),mo('·'),sum(eq('k',1),mn(99),fr(mn(1),mr(mi('k'),par(mi('k'),mo('+'),mn(1))))))],99,'1/(k(k+1)) = 1/k − 1/(k+1). Усе скорочується, лишається 1 − 1/100 = 0,99. Помножене на 100 дає 99.'),
+m5:MQ('Ланцюг логарифмів',[pw(par(lg(mn(2),mn(3)),mo('·'),lg(mn(3),mn(4)),mo('·'),lg(mn(4),mn(5)),mo('·'),mo('…'),mo('·'),lg(mn(63),mn(64))),mn(2)),mr(mo('−'),sq(mr(pw(mn(13),mn(2)),mo('−'),pw(mn(12),mn(2)))))],31,'Ланцюг скорочується до log₂64 = 6, квадрат — 36. √(169 − 144) = 5. 36 − 5 = 31.'),
+m6:MQ('Дві границі',[mr(lim('x',mi('∞'),fr(mr(mn(12),pw(mi('x'),mn(3)),mo('−'),mn(5),mi('x'),mo('+'),mn(999)),mr(mn(3),pw(mi('x'),mn(3)),mo('+'),pw(mi('x'),mn(2))))),mo('·'),lim('x',mn(0),fr(mr(mi('sin'),mn(5),mi('x')),mi('x'))))],20,'Перша границя — відношення старших коефіцієнтів: 12/3 = 4. Друга — 5. Добуток 20.'),
+m7:MQ('Корінь із монстра',[mr(sq(mr(pw(mn(1000001),mn(2)),mo('−'),pw(mn(999999),mn(2)))),mo('−'),sum(eq('k',1),mn(44),par(mn(2),mi('k'),mo('−'),mn(1))))],64,'Різниця квадратів: (a − b)(a + b) = 2 · 2 000 000 = 4 000 000, корінь = 2000. Сума перших 44 непарних чисел = 44² = 1936. 2000 − 1936 = 64.'),
+m8:MQ('Спряжені вирази',[mr(pw(par(mn(3),mo('+'),mn(2),sq(mn(2))),mn(12)),mo('·'),pw(par(mn(3),mo('−'),mn(2),sq(mn(2))),mn(12))),mr(mo('+'),mn(99),mo('·'),par(pw(mr(mi('sin'),mo('⁡')),mn(2)),mn('17°'),mo('+'),pw(mi('cos'),mn(2)),mn('17°')))],100,'(3 + 2√2)(3 − 2√2) = 9 − 8 = 1, тож перший доданок = 1. sin² + cos² = 1, тож другий = 99. Разом 100.'),
+c1:CH('Ланцюг дій №1','8 + 6 × 7 − 48 ÷ (4 + 2 × 2) + 9 × (11 − 7) − 5 × 3 + 14 ÷ 2',72,'8 + 42 − 6 + 36 − 15 + 7 = 72.'),
+c2:CH('Ланцюг дій №2','(17 − 5) × 4 ÷ 6 + 13 × 3 − (24 + 18) ÷ 7 × 5 + 9 − 2 × (8 − 11 + 6)',20,'8 + 39 − 30 + 9 − 6 = 20.'),
+c3:CH('Ланцюг дій №3','96 ÷ 8 × 3 − 7 × (15 − 9) + 45 ÷ 9 × (2 + 6) − 11 + 4 × 4 ÷ 8',25,'36 − 42 + 40 − 11 + 2 = 25.'),
+w1:WD('14 жовтня 1987 року',2,'q=14, m=10, K=87, J=19: 14 + 28 + 87 + 21 + 4 + 95 = 249; 249 mod 7 = 4 — середа.'),
+w2:WD('12 лютого 1809 року',6,'Лютий — це 14-й місяць 1808 року: q=12, m=14, K=8, J=18: 12 + 39 + 8 + 2 + 4 + 90 = 155; 155 mod 7 = 1 — неділя.'),
+w3:WD('29 січня 1896 року',2,'Січень — 13-й місяць 1895 року: q=29, m=13, K=95, J=18: 29 + 36 + 95 + 23 + 4 + 90 = 277; 277 mod 7 = 4 — середа.')});
+/* ===== ЕТАП III: АБСТРАКТНИЙ МОЗОК ===== */
+const ABC='АБВГҐДЕЄЖЗИІЇЙКЛМНОПРСТУФХЦЧШЩЬЮЯ';
+const enc1=w=>[...w].map((c,i)=>ABC[(ABC.indexOf(c)+i+1)%33]).join(''),enc2=w=>[...w].reverse().map(c=>ABC[32-ABC.indexOf(c)]).join('');
+const abcBox=`<div class="how"><b>АБЕТКА (33 літери)</b><div class="code abc">${[...ABC].map((c,i)=>`<span>${c}<i>${i+1}</i></span>`).join('')}</div></div>`;
+const T_=(t,x,vis)=>Object.assign(x,{t},vis?{vis}:{});
+const L2A=()=>({
+x1:T_('Шифр зі зсувом',C(`Якщо КІТ шифрується як <b>${enc1('КІТ')}</b>, то яке слово зашифровано як <b>${enc1('МОРЕ')}</b>?`,['МОРЕ','МОВА','НОРА','ПОЛЕ'],0,'Першу літеру зсунуто на 1 вперед по абетці, другу — на 2, третю — на 3, четверту — на 4. Розшифровуємо, зсуваючи назад.'),abcBox),
+x2:T_('Подвійний шифр',C(`ЛІС шифрується як <b>${enc2('ЛІС')}</b>. Яке слово зашифровано як <b>${enc2('ЗОРЯ')}</b>?`,['ЗОРЯ','ЗИМА','РОСА','НОРА'],0,'Два шари: слово читають навспак, а кожну літеру замінюють «дзеркальною» в абетці (1 ↔ 33, 2 ↔ 32, … тобто номер n стає 34 − n).'),abcBox),
+x3:T_('Лицарі та брехуни',C('Лицарі завжди кажуть правду, брехуни завжди брешуть. А каже: «Б — лицар». Б каже: «Ми з А різного типу». Хто вони?',['обидва лицарі','А лицар, Б брехун','А брехун, Б лицар','обидва брехуни'],3,'Якби А був лицарем, Б теж був би лицарем, і твердження Б про різні типи стало б брехнею лицаря. Отже, А — брехун, тому Б не лицар. Обидва брехуни.')),
+x4:T_('Один правдивий свідок',C('Один із чотирьох вкрав ключ, і РІВНО одне твердження правдиве. Андрій: «Це Борис». Борис: «Це Гліб». Віктор: «Це не я». Гліб: «Борис бреше». Хто вкрав?',['Андрій','Борис','Віктор','Гліб'],2,'Твердження Бориса й Гліба протилежні, тож рівно одне з них правдиве. Тоді Андрій і Віктор брешуть. Брехня «це не я» означає, що вкрав Віктор.')),
+x5:T_('12 монет і терези',N('Є 12 однакових на вигляд монет. Одна фальшива: невідомо, легша вона чи важча. Яка мінімальна кількість зважувань на шалькових терезах без гир гарантовано знайде її та визначить, легша вона чи важча?',3,'Два зважування дають лише 9 різних результатів, а можливих відповідей 24. Трьох зважувань (27 результатів) достатньо: це класична стратегія з групами по 4.')),
+x6:T_('Ведучий, який не знає',C('За одними з 3 дверей приз. Ви обрали двері №1. Ведучий, який НЕ ЗНАЄ, де приз, навмання відчинив одні з двох інших дверей, і там виявилося порожньо. Яка тепер імовірність виграти, якщо змінити вибір?',['1/3','1/2','2/3','3/4'],1,'Пастка відмінності від класичного Монті Голла: ведучий міг випадково відкрити приз. Умова «там порожньо» залишає дві рівноймовірні можливості: 1/2.')),
+x7:T_('Парадокс двох дітей',C('У родині двоє дітей. Відомо, що принаймні один із них — хлопчик. Яка ймовірність, що обидва хлопчики? (Стать кожної дитини незалежна, шанси 50/50; про сім’ю відомо лише це.)',['1/2','1/4','1/3','2/3'],2,'Рівноймовірні варіанти: ХХ, ХД, ДХ, ДД. Умова виключає ДД, а з трьох, що лишилися, підходить один: 1/3.')),
+x8:T_('Задача Вейсона',C('На кожній картці з одного боку літера, з іншого — число. Видно: <b>А · К · 4 · 7</b>. Які картки ОБОВʼЯЗКОВО перевернути, щоб перевірити правило «якщо з одного боку голосна, то з іншого — парне число»?',['А і 4','тільки А','А і 7','А, 4 і 7'],2,'Правило порушує лише пара «голосна + непарне». Тому перевіряємо голосну А та непарне 7. Що б не було за 4, правило не порушиться.')),
+x9:T_('Прихована послідовність літер',C('Яка літера наступна: О, Д, Т, Ч, П, Ш, С, ?',['Д','В','Н','О'],1,'Це перші літери чисел: один, два, три, чотири, пʼять, шість, сім, вісім.')),
+x10:T_('Послідовність, що описує себе',N('Продовжте ряд: 1, 11, 21, 1211, 111221, ?',312211,'Кожен член «зачитує» попередній: у 111221 є три 1, дві 2, одна 1 → 312211.')),
+x11:T_('Парадокс самопосилання',C('Чотири твердження: 1) «Тут рівно одне хибне твердження». 2) «Тут рівно два хибні». 3) «Тут рівно три хибні». 4) «Тут рівно чотири хибні». Яке з них істинне?',['перше','друге','третє','четверте'],2,'Твердження суперечать одне одному, тому істинним може бути щонайбільше одне. Якщо істинне рівно одне, то хибних три — це третє. (Якби хибними були всі чотири, четверте стало б істинним — суперечність.)')),
+x12:T_('25 коней',N('Є 25 коней з різною сталою швидкістю. В одному забігу беруть участь не більш як 5, секундоміра немає. Яка мінімальна кількість забігів гарантовано визначить трьох найшвидших у правильному порядку?',7,'5 забігів по групах, 6-й — між переможцями. Після цього лишається 5 претендентів на 2-ге і 3-тє місця, тому достатньо 7-го забігу.')),
+x13:T_('Неочевидний ряд',N('Продовжте ряд: 2, 12, 36, 80, 150, ?',252,'Члени ряду — n³ + n²: 1+1, 8+4, 27+9, 64+16, 125+25, далі 216 + 36 = 252.'))});
+/* ===== ДИНАМІЧНА ПАМʼЯТЬ (25 с) ===== */
+const MCOL={red:['#ef4444','червоний','червона','червоної'],blue:['#3b6bff','синій','синя','синьої'],green:['#22c55e','зелений','зелена','зеленої'],violet:['#a855f7','фіолетовий','фіолетова','фіолетової'],orange:['#ff7a1a','помаранчевий','помаранчева','помаранчевої'],cyan:['#67e8f9','блакитний','блакитна','блакитної'],pink:['#f472b6','рожевий','рожева','рожевої'],white:['#f8fafc','білий','біла','білої']};
+const MSH=[['коло','<circle cx="50" cy="50" r="40"/>'],['трикутник','<polygon points="50,8 92,86 8,86"/>'],['квадрат','<rect x="15" y="15" width="70" height="70"/>'],['ромб','<polygon points="50,4 76,50 50,96 24,50"/>'],['пʼятикутник','<polygon points="50,8 91,38 75,87 25,87 9,38"/>'],['шестикутник','<polygon points="28,12 72,12 95,50 72,88 28,88 5,50"/>'],['зірка','<polygon points="50,4 62,36 96,38 69,59 79,93 50,73 21,93 31,59 4,38 38,36"/>'],['хрест','<polygon points="36,8 64,8 64,36 92,36 92,64 64,64 64,92 36,92 36,64 8,64 8,36 36,36"/>'],['півмісяць','<path d="M64 8A44 44 0 1 0 64 92A36 44 0 0 1 64 8Z"/>'],['стрілка','<polygon points="4,36 52,36 52,14 96,50 52,86 52,64 4,64"/>']];
+const memStill=it=>`<div class="mstill">${it.map(m=>`<span>${m.h}<small>${m.label}</small></span>`).join('')}</div>`;
+const memShapes=()=>{const base=['red','blue','green','violet','orange','pink','white'],cols=shuf(base.concat(shuf(base).slice(0,3)));const items=MSH.map((s,i)=>({name:s[0],c:cols[i],h:`<svg viewBox="0 0 100 100" fill="${MCOL[cols[i]][0]}">${s[1]}</svg>`,label:s[0]+' · '+MCOL[cols[i]][1]}));return{kind:'A',items:shuf(items)}};
+const memDigits=()=>{const ds=shuf([1,2,3,4,5,6,7,8,9]),keys=shuf(Object.keys(MCOL));return{kind:'B',items:keys.map((c,i)=>({c,d:ds[i],h:`<b style="color:${MCOL[c][0]}">${ds[i]}</b>`,label:MCOL[c][1]}))}};
+const memRef=m=>`<p class="mu" style="margin:0 0 8px">Фігури, що були в русі:</p>${memStill(m.items)}`;
+const recallShape=m=>{const t=m.items[R(m.items.length)],names=['red','blue','green','violet','orange','pink','white'].map(k=>MCOL[k][1]),good=MCOL[t.c][1],o=shuf(shuf(names.filter(x=>x!=good)).slice(0,5).concat(good));return{ty:'c',ck:1,t:'Памʼять: колір фігури',q:`Блок динамічної памʼяті (рухомі фігури): якого кольору була фігура «${t.name}»?`,o,a:o.indexOf(good),e:`Фігура «${t.name}» мала колір: ${good}.`,ar:memRef(m)}};
+const recallDigits=(m,mode)=>{const[a,b,c]=shuf(m.items.filter(x=>x.c!='cyan'&&x.c!='blue').concat(shuf(m.items.filter(x=>x.c=='cyan'||x.c=='blue')).slice(0,1)));const acc=x=>MCOL[x.c][2].replace(/а$/,'у').replace(/я$/,'ю');let q,v,e;
+if(mode=='sum'){const o=m.items.find(x=>x.c=='orange'),u=m.items.find(x=>x.c=='blue');q='Яка сума помаранчевої та синьої цифр із блоку памʼяті?';v=o.d+u.d;e=`${o.d} + ${u.d} = ${v}.`}
+else{q=`Помножте ${acc(a)} цифру з блоку памʼяті на ${acc(b)} та додайте ${acc(c)}. Скільки вийде?`;v=a.d*b.d+c.d;e=`${a.d} × ${b.d} + ${c.d} = ${v}.`}
+return{ty:'n',ck:1,t:'Памʼять: обчислення з цифрами',q:'Блок динамічної памʼяті (рухомі цифри): '+q,a:v,e,ar:memRef(m)}};
+/* ===== ЗБІРКА РІВНЯ 2 ===== */
+const mix=it=>{if(it.ty=='c'&&!it.ck&&it.o!==DAYS){const good=it.o[it.a];it.o=shuf(it.o);it.a=it.o.indexOf(good)}return it};
+function buildL2(){const M=L2M(),A=L2A(),m1=memDigits(),m2=memShapes(),m3=memDigits();
+const s2=[M.c1,M.m1,M.w1,{mem:1,dyn:m1},M.m2,M.m4,recallDigits(m1,'sum'),M.m3,M.c2,M.m5,M.w2,M.m6,M.m7,M.c3,M.w3,M.m8];
+const s3=[A.x9,{mem:1,dyn:m2},A.x3,A.x1,recallShape(m2),A.x13,A.x7,A.x5,A.x10,{mem:1,dyn:m3},A.x8,A.x4,A.x6,recallDigits(m3,'mix'),A.x2,A.x11,A.x12];
+return[L2S1(),s2,s3.map(x=>x.mem?x:mix(x))]}
+
+/* ===== КОНФІГУРАЦІЯ РІВНІВ ===== */
+const RM=['','I','II','III'];
+const LEVELS={
+1:{name:'РІВЕНЬ 1',total:60,per:20,min:40,max:160,mem:8,iq:[[0,40],[15,67],[30,100],[45,130],[60,160]],ticks:[40,70,85,100,115,130,160],
+stages:['Логіка та простір','Арифметика та увага','Абстракція та пам’ять'],ax:['Логіка та простір','Арифметика та увага','Абстрактне мислення','Оперативна пам’ять'],radar:[['Логіка','та простір'],['Арифметика','та увага'],['Абстрактне','мислення'],['Оперативна','пам’ять']],
+tp:['Тренуйте мисленні повороти фігур і пошук одразу кількох правил у матрицях (кількість, поворот, заливка, розташування).','Розкладайте вирази суворо за порядком дій і не поспішайте з «очевидною» відповіддю: багато задач містять пастки.','Практикуйте аналогії, силогізми та пошук закономірностей у числових рядах.','Групуйте елементи в одне ціле (колір + форма + позиція) і проговорюйте їх подумки протягом 8 секунд.']},
+2:{name:'РІВЕНЬ 2 · PRO',total:45,per:15,min:50,max:175,mem:25,iq:[[0,50],[9,90],[18,115],[27,135],[36,152],[45,175]],ticks:[50,70,85,100,115,130,145,175],
+stages:['Візуальний хардкор','Екстремальна математика','Абстрактний мозок'],ax:['Візуальний хардкор','Екстремальна математика','Абстрактний мозок','Динамічна пам’ять'],radar:[['Візуальний','хардкор'],['Екстремальна','математика'],['Абстрактний','мозок'],['Динамічна','пам’ять']],
+tp:['Розбивайте складну матрицю на окремі шари й перевіряйте кожне правило незалежно. У просторових задачах відстежуйте 1–2 «якірні» деталі.','Перш ніж рахувати, шукайте множник-нуль, нульовий степінь або скорочення. У ланцюгах спершу виконайте дужки, потім × і ÷.','Формалізуйте умову: випишіть усі можливі випадки та відкиньте ті, що суперечать твердженням.','Не намагайтеся стежити за всім одразу: фіксуйте пари «об’єкт — колір», повторюючи їх подумки по колу.']}};
+let LV=1,pos=0,cur=null,ans=[],t0=0,tick,cdT,cdI,raf,RES=[],Q=[],seq=[];
+const LVL=()=>LEVELS[LV];
+function assemble(lv){const q=[],sq_=[],stages=lv==1?buildL1():buildL2(),MA={5:0,14:1,27:2,45:3};
+stages.forEach((L,s)=>{let n=0;L.forEach(it=>{if(it.mem){sq_.push({...it,st:s+1});return}it.st=s+1;it.n=++n;it.id=q.length;q.push(it);sq_.push(it);if(lv==1&&MA[q.length]!=null)sq_.push({mem:1,html:SETS[MA[q.length]].html,st:s+1})})});
+Q=q;seq=sq_}
+const fmt=s=>String(s/60|0).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+const stopMem=()=>{clearTimeout(cdT);clearInterval(cdI);cancelAnimationFrame(raf)};
+/* ===== ДИНАМІЧНА ПАМ’ЯТЬ ===== */
+function dynMem(it){const c=$('#card'),m=it.dyn,sec=LVL().mem,A=m.kind=='A';c.classList.add('mem','dyn');
+c.innerHTML=`<h2>ДИНАМІЧНА ПАМ’ЯТЬ</h2><p class="mu">${A?'10 фігур рухатимуться полем. Запам’ятайте <b>колір кожної фігури</b>.':'8 цифр рухатимуться полем. Запам’ятайте <b>яка цифра якого кольору</b>.'}<br>Показ триває ${sec} секунд і лише один раз. Запитання з’явиться через кілька кроків.</p><button class="kgo" id="mgo">ПОЧАТИ ПОКАЗ · ${sec} с</button>`;
+$('#mgo').onclick=()=>{c.innerHTML=`<div class="mhd"><span>${A?'ФІГУРИ × 10':'ЦИФРИ × 8'}</span><b id="cd">${sec}</b></div><div class="pb"><i id="tb" style="width:100%"></i></div><div class="arena${A?'':' dg'}" id="arena"></div>`;
+const ar=$('#arena');ar.scrollIntoView({block:'nearest'});const W=ar.clientWidth,H=ar.clientHeight,sz=Math.max(40,Math.min(58,W/7)),cols=3,rows=Math.ceil(m.items.length/cols);
+const cells=shuf([...Array(cols*rows).keys()]);
+const P_=m.items.map((x,i)=>{const el=document.createElement('div');el.className='mit';el.style.width=el.style.height=sz+'px';el.style.fontSize=sz*.92+'px';el.innerHTML=x.h;ar.appendChild(el);const a=Math.random()*6.283,v=W*(.2+Math.random()*.13);
+return{el,x:(cells[i]%cols+.5)*W/cols-sz/2,y:((cells[i]/cols|0)+.5)*H/rows-sz/2,vx:Math.cos(a)*v,vy:Math.sin(a)*v}});
+const end=performance.now()+sec*1000;let last=performance.now();
+const loop=now=>{const dt=Math.min(.04,(now-last)/1000);last=now;
+P_.forEach(p=>{if(Math.random()<dt*.6){const a=(Math.random()-.5)*1.8,vx=p.vx*Math.cos(a)-p.vy*Math.sin(a);p.vy=p.vx*Math.sin(a)+p.vy*Math.cos(a);p.vx=vx}p.x+=p.vx*dt;p.y+=p.vy*dt});
+for(let i=0;i<P_.length;i++)for(let j=i+1;j<P_.length;j++){const a=P_[i],b=P_[j],dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy)||1,min=sz*.9;if(d<min){const nx=dx/d,ny=dy/d,o=(min-d)/2;a.x-=nx*o;a.y-=ny*o;b.x+=nx*o;b.y+=ny*o;const k=(a.vx-b.vx)*nx+(a.vy-b.vy)*ny;if(k>0){a.vx-=k*nx;a.vy-=k*ny;b.vx+=k*nx;b.vy+=k*ny}}}
+P_.forEach(p=>{if(p.x<0){p.x=0;p.vx=Math.abs(p.vx)}if(p.x>W-sz){p.x=W-sz;p.vx=-Math.abs(p.vx)}if(p.y<0){p.y=0;p.vy=Math.abs(p.vy)}if(p.y>H-sz){p.y=H-sz;p.vy=-Math.abs(p.vy)}
+const sp=Math.hypot(p.vx,p.vy)||1,t=Math.max(W*.18,Math.min(W*.36,sp));p.vx*=t/sp;p.vy*=t/sp;p.el.style.transform=`translate3d(${p.x}px,${p.y}px,0)`});
+const left=Math.max(0,end-now);$('#cd').textContent=Math.ceil(left/1000);$('#tb').style.width=left/(sec*10)+'%';if(left>0)raf=requestAnimationFrame(loop)};
+loop(last);cdT=setTimeout(()=>{stopMem();pos++;show()},sec*1000)}}
+function show(){stopMem();const it=seq[pos];if(!it)return fin();
+$('#bar i').style.width=pos/seq.length*100+'%';cur=null;const c=$('#card'),w=$('#ftw'),L=LVL();c.className='card';scrollTo(0,0);
+if(it.mem){$('#code').textContent=`Р${LV} · ЕТАП ${RM[it.st]} · МОДУЛЬ ПАМ’ЯТІ`;w.innerHTML='';
+if(it.dyn)return dynMem(it);const S_=L.mem;c.classList.add('mem');
+c.innerHTML=`<h2>ЗАПАМ’ЯТАЙТЕ ЕЛЕМЕНТИ</h2><p class="mu">Запам’ятайте порядок зліва направо, форму, цифри та кольори. Показ — один раз.</p><div class="vis">${it.html}</div><div class="cd" id="cd">${S_}</div><div class="pb"><i id="tb" style="width:100%"></i></div>`;
+const tb=$('#tb');requestAnimationFrame(()=>requestAnimationFrame(()=>{tb.style.transition='width '+S_+'s linear';tb.style.width='0%'}));
+let s=S_;cdI=setInterval(()=>{s--;if(s>0)$('#cd').textContent=s},1000);
+cdT=setTimeout(()=>{stopMem();pos++;show()},S_*1000);return}
+$('#code').textContent=`Р${LV} · ЕТАП ${RM[it.st]} · ${String(it.n).padStart(2,'0')}/${L.per}`;
+w.innerHTML=`<button class="btn" id="nx" disabled>${pos==seq.length-1?'Завершити':'Далі →'}</button>`;const b=$('#nx');
+let h=`<div class="term"><u></u><span>ЗАПИТ ${String(it.id+1).padStart(2,'0')}/${L.total}</span><em>${L.stages[it.st-1]}</em></div><div class="qb"><div class="q">${it.q}</div>${it.vis||''}</div><div class="az"><div class="dv"><span>ВАША ВІДПОВІДЬ</span></div>`;
+if(it.ty=='n')h+='<input id="in" type="text" inputmode="decimal" placeholder="> введіть число" autocomplete="off">';
+else{const o=it.ty=='y'?['ТАК','НІ']:it.o,cls=it.ty=='g'?'g':it.ty=='y'?'y':o.length>6?'t d':'t';h+=`<div class="og ${cls}"${it.ty=='g'?` style="grid-template-columns:repeat(${o.length>4?3:2},minmax(0,1fr))"`:''}>`+o.map((x,i)=>`<button class="opt" data-i="${i}"><span class="bg">${'ABCDEFG'[i]}</span><span class="ot">${x}</span></button>`).join('')+'</div>'}
+c.innerHTML=h+'</div>';
+if(it.ty=='n'){const inp=$('#in');inp.oninput=e=>{cur=e.target.value;const t=String(cur).replace(/\s/g,'').replace(',','.');b.disabled=!(t!==''&&!isNaN(Number(t)))};inp.onkeydown=e=>{if(e.key=='Enter'&&!b.disabled)b.click()};if(!matchMedia('(pointer:coarse)').matches)inp.focus()}
+else c.querySelectorAll('.opt').forEach(el=>el.onclick=()=>{c.querySelectorAll('.opt').forEach(x=>x.classList.remove('sel'));el.classList.add('sel');cur=+el.dataset.i;b.disabled=false});
+b.onclick=()=>{if(b.disabled)return;b.disabled=true;ans[it.id]=cur;pos++;show()}}
+const ok=(q,v)=>v==null?false:q.ty=='n'?Number(String(v).replace(/\s/g,'').replace(',','.'))===q.a:v===q.a;
+const iqOf=(n,P_)=>{for(let i=1;i<P_.length;i++)if(n<=P_[i][0]){const[a,b]=[P_[i-1],P_[i]];return Math.round(a[1]+(b[1]-a[1])*(n-a[0])/(b[0]-a[0]))}return P_[P_.length-1][1]};
+const erf=x=>{const t=1/(1+.3275911*Math.abs(x)),y=1-(((((1.061405429*t-1.453152027)*t)+1.421413741)*t-.284496736)*t+.254829592)*t*Math.exp(-x*x);return x>=0?y:-y};
+let TAB=1,FLT='all';
+function gauss(iq){const L=LVL(),X=v=>20+(v-L.min)/(L.max-L.min)*320,Yf=v=>170-Math.exp(-Math.pow(v-100,2)/450)*130;let d='';for(let v=L.min;v<=L.max;v++)d+=(v==L.min?'M':'L')+X(v).toFixed(1)+' '+Yf(v).toFixed(1);
+const ux=X(iq),uy=Yf(iq),lx=Math.min(Math.max(ux,46),314),ty=uy<40?uy+26:uy-16;
+const tk=L.ticks.map(v=>`<text x="${X(v)}" y="187" text-anchor="middle" class="tk">${v}</text>`).join('');
+return `<svg viewBox="0 0 360 196" class="gs" role="img" aria-label="Розподіл IQ"><defs><linearGradient id="gg" x1="0" x2="1"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#A855F7"/></linearGradient><linearGradient id="gf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#38BDF8" stop-opacity=".5"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/></linearGradient><clipPath id="gc"><rect x="0" y="0" width="${ux}" height="200"/></clipPath></defs>
+<path d="${d} L${X(L.max)} 170 L${X(L.min)} 170Z" fill="url(#gf)" clip-path="url(#gc)" class="gfill"/><line x1="20" y1="170" x2="340" y2="170" stroke="rgba(255,255,255,.18)"/>
+<line x1="${X(100)}" y1="38" x2="${X(100)}" y2="170" stroke="rgba(255,255,255,.35)" stroke-dasharray="3 4"/><text x="${X(100)}" y="30" text-anchor="middle" class="tk">СЕРЕДНЄ 100</text>
+<path d="${d}" fill="none" stroke="url(#gg)" stroke-width="2.5" stroke-linecap="round" pathLength="1" class="gline"/>
+<g class="gmk"><line x1="${ux}" y1="${uy}" x2="${ux}" y2="170" stroke="#38BDF8" stroke-width="1.5"/><circle cx="${ux}" cy="${uy}" r="10" fill="rgba(56,189,248,.25)"/><circle cx="${ux}" cy="${uy}" r="4.5" fill="#fff" stroke="#38BDF8" stroke-width="2"/><text x="${lx}" y="${ty}" text-anchor="middle" class="rv">ВИ: ${iq}</text></g>${tk}</svg>`}
+function radar(v){const LB=LVL().radar;const cx=180,cy=160,r=92,A=[[0,-1],[1,0],[0,1],[-1,0]],pt=(i,f)=>[cx+A[i][0]*r*f,cy+A[i][1]*r*f];
+const ring=f=>A.map((_,i)=>pt(i,f).join(',')).join(' '),rings=[.25,.5,.75,1].map(f=>`<polygon points="${ring(f)}" fill="none" stroke="rgba(255,255,255,${f==1?.24:.1})"/>`).join(''),axes=A.map((_,i)=>`<line x1="${cx}" y1="${cy}" x2="${pt(i,1)[0]}" y2="${pt(i,1)[1]}" stroke="rgba(255,255,255,.14)"/>`).join('');
+const P_=v.map((p,i)=>pt(i,Math.max(p,3)/100)),poly=P_.map(x=>x.join(',')).join(' '),dots=P_.map(([x,y])=>`<circle cx="${x}" cy="${y}" r="4.5" fill="#fff" stroke="#38BDF8" stroke-width="2"/>`).join('');
+const pos=[[cx,cy-r-38,'middle'],[cx+r+10,cy-10,'start'],[cx,cy+r+16,'middle'],[cx-r-10,cy-10,'end']];
+const lab=pos.map(([x,y,an],i)=>`<text x="${x}" y="${y}" text-anchor="${an}" class="rl"><tspan x="${x}">${LB[i][0]}</tspan><tspan x="${x}" dy="13">${LB[i][1]}</tspan><tspan x="${x}" dy="13" class="rv">${v[i]}%</tspan></text>`).join('');
+return `<svg viewBox="0 0 360 320" class="rs" role="img" aria-label="Когнітивний профіль">${rings}${axes}<polygon points="${poly}" fill="rgba(56,189,248,0.25)" stroke="#38BDF8" stroke-width="2" stroke-linejoin="round" class="rp"/><g class="rd">${dots}</g>${lab}</svg>`}
+function fin(){stopMem();clearInterval(tick);const L=LVL();$('#bar i').style.width='100%';$('#ftw').innerHTML='<button class="btn" onclick="toProfile()">До профілю</button>';$('#code').textContent=`${L.name} // ЗВІТ`;$('#card').className='dash';
+const res=RES=Q.map(q=>ok(q,ans[q.id])),tot=res.filter(Boolean).length,iq=iqOf(tot,L.iq);saveResult(iq,LV);
+const pc=Math.min(99.9,Math.round(50*(1+erf((iq-100)/15/Math.SQRT2))*10)/10),lv=iq>=145?'рівень геніальності / Mensa':iq>=130?'високий інтелект':iq>=115?'вище середнього':iq>=85?'середній показник':iq>=70?'нижче середнього':iq>=55?'знижений рівень (близько до випадкових відповідей)':'критично низький рівень / випадкові кліки';
+const pcs=s=>{const k=Q.filter(q=>q.st==s&&!q.ck);return Math.round(k.filter(q=>res[q.id]).length/k.length*100)},ck=Q.filter(q=>q.ck),vals=[pcs(1),pcs(2),pcs(3),Math.round(ck.filter(q=>res[q.id]).length/ck.length*100)];
+const AX=L.ax,mx=Math.max(...vals),mn_=Math.min(...vals),bi=vals.indexOf(mx),wi=vals.indexOf(mn_),bal=mx==mn_;
+const an=`<div class="an">${AX.map((a,i)=>`<div><div class="ax"><span>${a}</span><span>${vals[i]}%</span></div><div class="pb"><i style="width:${vals[i]}%"></i></div></div>`).join('')}
+${bal?`<div class="bx r"><b>ЗБАЛАНСОВАНИЙ ПРОФІЛЬ</b>Усі чотири напрями показали однаковий рівень: ${mx}%.</div>`:`<div class="bx g"><b>НАЙСИЛЬНІША СТОРОНА</b>${AX[bi]} — ${mx}% правильних відповідей.</div><div class="bx r"><b>ЗОНА РОЗВИТКУ</b>${AX[wi]} — ${mn_}%. ${L.tp[wi]}</div>`}</div>`;
+$('#card').innerHTML=`<div class="row2"><div class="pn2 hs rise" style="--i:0"><div class="lb">ПІДСУМКОВИЙ IQ · ${L.name}</div><div class="cap"><b>${iq}</b></div><div class="lv">${lv.toUpperCase()}</div><div class="st">${tot}/${L.total} правильно · час ${$('#tm').textContent}<br>шкала ${L.min}–${L.max}</div></div>
+<div class="pn2 rise" style="--i:1"><div class="lb">РОЗПОДІЛ IQ У ПОПУЛЯЦІЇ</div>${gauss(iq)}<p class="pcx">Ваш результат вищий, ніж у <b>${pc}%</b> населення</p></div></div>
+<div class="row2"><div class="pn2 rise" style="--i:2"><div class="lb">КОГНІТИВНИЙ ПРОФІЛЬ</div>${radar(vals)}</div><div class="pn2 rise" style="--i:3"><div class="lb">АНАЛІТИКА ПРОФІЛЮ</div>${an}</div></div>
+<p class="mu" style="text-align:center;margin:0 0 6px">Орієнтовна оцінка для самоперевірки; це не клінічний психометричний тест. Вісь пам’яті — це ${ck.length} контрольні питання після екранів запам’ятовування (вони також входять до відповідного етапу в архіві).</p>
+<h2 style="margin-top:22px">Архів відповідей</h2><p class="mu" style="margin:0">Оберіть категорію й натисніть на запитання, щоб побачити умову, вашу відповідь, правильну відповідь і пояснення.</p><div class="tabs" id="tabs"></div><div class="flt" id="flt"></div><div class="lst" id="lst"></div>`;
+TAB=1;FLT='all';drawArc();scrollTo(0,0)}
+function drawArc(){const nm=LVL().stages;
+$('#tabs').innerHTML=[1,2,3].map(s=>`<button class="tb${TAB==s?' on':''}" onclick="setTab(${s})">Етап ${RM[s]}: ${nm[s-1]} (${Q.filter(q=>q.st==s&&RES[q.id]).length}/${LVL().per})</button>`).join('');
+const L=Q.filter(q=>q.st==TAB),g=L.filter(q=>RES[q.id]),b=L.filter(q=>!RES[q.id]);
+$('#flt').innerHTML=[['all',`Всі (${L.length})`],['ok',`Тільки правильні ✓ (${g.length})`],['bad',`Тільки помилки ✗ (${b.length})`]].map(([k,t])=>`<button class="fb${FLT==k?' on':''}" onclick="setF('${k}')">[ ${t} ]</button>`).join('');
+const sh=FLT=='ok'?g:FLT=='bad'?b:L;
+$('#lst').innerHTML=sh.length?sh.map((q,i)=>`<button class="rw ${RES[q.id]?'ok':'bad'}" style="animation-delay:${Math.min(i,12)*.03}s" onclick="openQ(${q.id})"><b>${q.id+1}</b><span>${q.t||q.q.replace(/<[^>]+>/g,'').slice(0,80)}</span><i>${RES[q.id]?'✓':'✗'}</i></button>`).join(''):'<p class="mu">У цій категорії немає таких запитань.</p>'}
+function setTab(n){TAB=n;drawArc()}function setF(f){FLT=f;drawArc()}
+function closeQ(){const m=document.getElementById('md');if(m)m.remove()}
+document.addEventListener('keydown',e=>{if(e.key=='Escape')closeQ()});
+function openQ(id){if(id<0||id>=Q.length)return;const q=Q[id],v=ans[id],good=RES[id];let o='';
+if(q.ty=='n'){o=`<div class="ao ${good?'ok':'bad'}"><span class="bg">✎</span><span>Ваша відповідь: <b>${v==null||v===''?'—':v}</b></span></div>`+(good?'':`<div class="ao ok"><span class="bg">✓</span><span>Правильна відповідь: <b>${q.a}</b></span></div>`)}
+else{const L=q.ty=='y'?['ТАК','НІ']:q.o;o=`<div class="og ${q.ty=='g'?'g':''}"${q.ty=='g'?` style="grid-template-columns:repeat(${L.length>4?3:2},1fr)"`:''}>`+L.map((x,i)=>{const c=i==q.a?'ok':i===v?'bad':'',tag=i==q.a&&i===v?'✓ ваша відповідь — вірно':i==q.a?'✓ правильно':i===v?'✗ ваша відповідь':'';return `<div class="ao ${c}"><span class="bg">${'ABCDEFG'[i]}</span><span class="ot">${x}</span>${tag?`<em>${tag}</em>`:''}</div>`}).join('')+'</div>'+(v==null?'<p class="mu">Відповіді не було.</p>':'')}
+closeQ();const m=document.createElement('div');m.className='md';m.id='md';
+m.innerHTML=`<div class="mc"><div class="mh"><span>ЕТАП ${RM[q.st]} · №${id+1}/${Q.length} · ${good?'✓ ВІРНО':'✗ ПОМИЛКА'}</span><button class="x" onclick="closeQ()">✕</button></div><div class="qb"><div class="q">${q.q}</div>${q.vis||''}${q.ar||''}</div><div class="dv"><span>ВІДПОВІДІ</span></div>${o}<div class="ex"><b>ПОЯСНЕННЯ</b><p>${q.e}</p></div><div class="mn"><button class="btn" onclick="openQ(${id-1})" ${id?'':'disabled'}>←</button><button class="btn" onclick="openQ(${id+1})" ${id<Q.length-1?'':'disabled'}>→</button></div></div>`;
+m.onclick=e=>{if(e.target==m)closeQ()};document.body.appendChild(m)}
+/* ===== dev.KAGERO PLATFORM: Firebase, сесія, екрани ===== */
+const FIREBASE_URL="https://iqtest-49b83-default-rtdb.europe-west1.firebasedatabase.app";
+let USER=null,KMODE='in',DLV=1,LBREQ=0;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),enc=encodeURIComponent;
+const api=async(p,m='GET',b)=>{const r=await fetch(FIREBASE_URL+p+'.json',{method:m,headers:b?{'Content-Type':'application/json'}:undefined,body:b?JSON.stringify(b):undefined});if(!r.ok)throw new Error(r.status);return r.json()};
+const hs=async t=>{try{const h=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('kagero:'+t));return[...new Uint8Array(h)].map(x=>x.toString(16).padStart(2,'0')).join('')}catch(e){return t}};
+const SS={get:()=>{try{return JSON.parse(localStorage.getItem('kagero_session'))}catch(e){return null}},set:v=>{try{localStorage.setItem('kagero_session',JSON.stringify(v))}catch(e){}},del:()=>{try{localStorage.removeItem('kagero_session')}catch(e){}}};
+function go(n){document.body.dataset.s=n;document.querySelectorAll('.scr').forEach(s=>{s.classList.remove('shown');s.classList.toggle('on',s.id=='s-'+n)});const e=$('#s-'+n);requestAnimationFrame(()=>requestAnimationFrame(()=>e.classList.add('shown')));scrollTo(0,0)}
+function toast(t){const e=$('#ktoast');e.textContent=t;e.classList.add('on');setTimeout(()=>e.classList.remove('on'),3500)}
+const EYE='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>',EYE0='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18M10.6 5.1A10 10 0 0112 5c6.5 0 10 7 10 7a17 17 0 01-3.2 4M6.5 6.6C3.8 8.4 2 12 2 12s3.5 7 10 7c1.7 0 3.2-.4 4.5-1M9.9 9.9a3 3 0 004.2 4.2"/></svg>';
+function setMode(m){KMODE=m;document.querySelectorAll('.ksw button').forEach(b=>b.classList.toggle('on',b.dataset.m==m));$('#kT').textContent=m=='in'?'Вхід':'Реєстрація';$('#kS').textContent=m=='in'?'З поверненням. Увійдіть у свій акаунт.':'Створіть акаунт, щоб зберігати результати.';$('#kgo').textContent=m=='in'?'Увійти':'Створити акаунт';$('#kaltT').textContent=m=='in'?'Немає акаунта?':'Вже маєте акаунт?';$('#kaltB').textContent=m=='in'?'Зареєструватися':'Увійти';$('#kp').autocomplete=m=='in'?'current-password':'new-password';msg('')}
+function msg(t,ok){const e=$('#kmsg');e.textContent=t;e.classList.toggle('ok',!!ok)}
+async function submitAuth(){const nick=$('#kn').value.trim(),pw=$('#kp').value;
+if(!/^[\p{L}\p{N}_-]{3,20}$/u.test(nick))return msg('Нікнейм: 3–20 символів (літери, цифри, _ або -).');
+if(pw.length<4)return msg('Пароль має містити щонайменше 4 символи.');
+const b=$('#kgo');b.disabled=true;msg('Зачекайте…',1);
+try{const key=nick.toLowerCase(),path='/users/'+enc(key),h=await hs(pw),u=await api(path);
+if(KMODE=='up'){if(u){msg('Цей нікнейм уже зайнятий.');return}
+const nu={username:nick,password:h,bestIQ:0,lastIQ:0,attempts:0,history:[]};await api(path,'PUT',nu);enter(key,nu)}
+else{if(!u||u.password!==h){msg('Невірний нікнейм або пароль.');return}enter(key,u)}}
+catch(e){msg('Не вдалося зʼєднатися з базою даних.')}finally{b.disabled=false}}
+function enter(key,u){const num=k=>u[k]||0;USER={key,username:u.username||key,password:u.password,bestIQ:num('bestIQ'),lastIQ:num('lastIQ'),attempts:num('attempts'),bestIQ2:num('bestIQ2'),lastIQ2:num('lastIQ2'),attempts2:num('attempts2'),history:Array.isArray(u.history)?u.history.filter(Boolean):Object.values(u.history||{})};SS.set({key});$('#kp').value='';msg('');hub()}
+function logout(){SS.del();USER=null;DLV=1;stopMem();clearInterval(tick);exitFS();$('#kn').value='';$('#kp').value='';setMode('in');go('auth')}
+function hub(){$('#kgreet').textContent='Вітаємо, '+USER.username;go('hub')}
+const hv=(h,l)=>h.filter(x=>((x&&x.lvl)||1)==l).map(x=>typeof x=='object'?x.iq:x).filter(x=>typeof x=='number');
+function spark(v){const W=300,H=120,p=16;if(v.length<2)return`<svg class="kspark" viewBox="0 0 ${W} ${H}"><path d="M16 90C70 90 90 40 150 60S240 30 284 40" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="2" stroke-dasharray="4 6"/></svg><p class="kmu" style="text-align:center">Пройдіть тест щонайменше двічі, щоб побачити динаміку.</p>`;
+const lo=Math.min(...v)-8,hi=Math.max(...v)+8,X=i=>p+i*(W-2*p)/(v.length-1),Y=x=>H-p-(x-lo)/(hi-lo)*(H-2*p);let d=`M${X(0)} ${Y(v[0])}`;
+for(let i=1;i<v.length;i++){const c=(X(i-1)+X(i))/2;d+=`C${c} ${Y(v[i-1])} ${c} ${Y(v[i])} ${X(i)} ${Y(v[i])}`}
+const dots=v.map((x,i)=>`<circle cx="${X(i)}" cy="${Y(x)}" r="${i==v.length-1?5:3}" fill="${i==v.length-1?'#FB7185':'#38BDF8'}" style="filter:drop-shadow(0 0 6px ${i==v.length-1?'#FB7185':'#38BDF8'})"/>`).join('');
+return`<svg class="kspark" viewBox="0 0 ${W} ${H}"><defs><linearGradient id="ks1" x1="0" x2="1"><stop offset="0" stop-color="#38BDF8"/><stop offset=".55" stop-color="#6366F1"/><stop offset="1" stop-color="#FB7185"/></linearGradient><linearGradient id="ks2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6366F1" stop-opacity=".35"/><stop offset="1" stop-color="#6366F1" stop-opacity="0"/></linearGradient></defs><path d="${d}L${X(v.length-1)} ${H}L${X(0)} ${H}Z" fill="url(#ks2)"/><path class="ln" pathLength="1" d="${d}" fill="none" stroke="url(#ks1)" stroke-width="3" stroke-linecap="round" style="filter:drop-shadow(0 0 7px rgba(99,102,241,.9))"/>${dots}</svg>`}
+function ring(iq,L){const C=2*Math.PI*52,pc=iq?Math.max(0,Math.min(1,(iq-L.min)/(L.max-L.min))):0;return`<svg viewBox="0 0 140 140"><defs><linearGradient id="kr1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38BDF8"/><stop offset=".6" stop-color="#6366F1"/><stop offset="1" stop-color="#A78BFA"/></linearGradient></defs><circle cx="70" cy="70" r="52" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="11"/><circle cx="70" cy="70" r="52" fill="none" stroke="url(#kr1)" stroke-width="11" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C*(1-pc)}" transform="rotate(-90 70 70)" style="transition:stroke-dashoffset 1.4s cubic-bezier(.16,1,.3,1)"/><text x="70" y="78" text-anchor="middle" class="ct">${iq||'—'}</text></svg>`}
+const stat=l=>{const s=l==1?'':'2';return{best:USER['bestIQ'+s],last:USER['lastIQ'+s],att:USER['attempts'+s]}};
+function dash(){go('dash');renderDash()}
+const greet=h=>h<5?'Доброї ночі':h<12?'Доброго ранку':h<18?'Добрий день':'Добрий вечір';
+const MONTHS=['січня','лютого','березня','квітня','травня','червня','липня','серпня','вересня','жовтня','листопада','грудня'],WDN=['Нд','Пн','Вт','Ср','Чт','Пт','Сб'];
+function week(){const now=new Date(),days=[...Array(7)].map((_,i)=>{const d=new Date(now.getFullYear(),now.getMonth(),now.getDate()-6+i);return{d,n:USER.history.filter(x=>x&&x.ts&&new Date(x.ts).toDateString()==d.toDateString()).length}}),mx=Math.max(1,...days.map(x=>x.n)),sum_=days.reduce((a,x)=>a+x.n,0);
+return`<div class="bars">${days.map((x,i)=>`<div class="bar${i==6?' now':''}">${x.n?`<em>${x.n}</em>`:''}<i><s style="height:${x.n?18+82*x.n/mx:0}%"></s></i><span>${WDN[x.d.getDay()]}</span></div>`).join('')}</div><p class="kmu">${sum_?'Спроб за 7 днів: '+sum_:'За останні 7 днів спроб не було.'}</p>`}
+const meter=l=>{const L=LEVELS[l],b=stat(l).best,p=b?Math.round((b-L.min)/(L.max-L.min)*100):0;return`<div class="mtr"><div><span>Рівень ${l}</span><b>${b||'—'}</b></div><div class="pb"><i style="width:${p}%"></i></div></div>`};
+function renderDash(){const now=new Date(),u=USER,L=LEVELS[DLV],S_=stat(DLV),total=u.attempts+u.attempts2,pc=S_.last?Math.round((S_.last-L.min)/(L.max-L.min)*100):0;
+const lvc=(n,t,d)=>`<button class="klvc l${n}" id="klv${n}"><b>РІВЕНЬ ${n}<small>${t}</small></b><span class="mu">${d}</span><span class="go2">${stat(n).att?'ЩЕ РАЗ':'СТАРТ'} ▸</span></button>`;
+$('#kd').innerHTML=`<div class="pn2 p-prof"><div class="gtop"><div class="kav"><div class="av">${esc(u.username[0].toUpperCase())}</div><div class="who"><div><span class="hi">${greet(now.getHours())},</span><b>${esc(u.username)}</b></div><span class="kmu">Спроб: ${total}</span></div></div><div class="clk"><b id="kclk">${now.toTimeString().slice(0,5)}</b><span>${now.getDate()} ${MONTHS[now.getMonth()]}</span></div></div><p class="motto">Зосередьтесь і покажіть свій максимум.</p><svg class="hwave" viewBox="0 0 600 90" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="hw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B82F6" stop-opacity=".45"/><stop offset="1" stop-color="#3B82F6" stop-opacity="0"/></linearGradient></defs><path d="M0 70C60 66 80 44 140 50S220 72 290 46 370 22 430 36 520 48 600 8V90H0Z" fill="url(#hw)"/><path d="M0 70C60 66 80 44 140 50S220 72 290 46 370 22 430 36 520 48 600 8" fill="none" stroke="#60A5FA" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg></div>
+<div class="pn2 p-lv"><div class="lb">РІВЕНЬ СКЛАДНОСТІ</div><div class="klv">${lvc(1,'БАЗОВИЙ · 60 ПИТАНЬ','Логіка, арифметика, абстракція, пам’ять.')}${lvc(2,'PRO / EXTREME · 45','Хардкор і рухома пам’ять 25 с.')}</div></div>
+<div class="p-sw" role="tablist"><span class="kmu">СТАТИСТИКА:</span>${[1,2].map(n=>`<button role="tab" data-l="${n}" class="${n==DLV?'on':''}">РІВЕНЬ ${n}</button>`).join('')}</div>
+<div class="pn2 p-last"><div class="lb">ОСТАННІЙ РЕЗУЛЬТАТ</div><div class="kring">${ring(S_.last,L)}<div><div class="kbig sm">${S_.last?pc+'%':'—'}</div><span class="kmu">шкали ${L.min}–${L.max}</span></div></div></div>
+<div class="pn2 p-best"><div class="lb">НАЙКРАЩИЙ РЕКОРД</div><div class="kbig">${S_.best||'—'}</div><span class="kmu">Спроб: ${S_.att}</span></div>
+<div class="pn2 p-chart"><div class="lb">ДИНАМІКА РЕЗУЛЬТАТІВ · Р${DLV}</div>${spark(hv(u.history,DLV).slice(-12))}</div>
+<div class="pn2 p-week"><div class="lb">АКТИВНІСТЬ ЗА ТИЖДЕНЬ</div>${week()}</div>
+<div class="pn2 p-stat"><div class="lb">РЕКОРДИ ЗА РІВНЯМИ</div>${meter(1)}${meter(2)}<p class="kmu">Заповнення — позиція на шкалі рівня.</p></div>
+<div class="pn2 p-lb"><div class="lb">ТОП-10 · РІВЕНЬ ${DLV}</div><div class="klb" id="klb"><p class="kmu">Завантаження…</p></div></div>`;
+$('#klv1').onclick=()=>startTest(1);$('#klv2').onclick=()=>startTest(2);
+document.querySelectorAll('.p-sw button').forEach(b=>b.onclick=()=>{DLV=+b.dataset.l;renderDash()});loadLB(DLV)}
+async function loadLB(l){const req=++LBREQ,f=l==1?'bestIQ':'bestIQ2';try{const d=await api('/leaderboard')||{},L=Object.entries(d).filter(([k,x])=>x&&typeof x[f]=='number'&&x[f]>0).sort((a,b)=>b[1][f]-a[1][f]).slice(0,10),e=$('#klb');
+if(!e||req!=LBREQ)return;e.innerHTML=L.length?L.map(([k,x],i)=>`<div class="klr${USER&&k==USER.key?' me':''}"><span class="rk">#${i+1}</span><span class="nm">${esc(x.username||k)}</span><span class="lvb l${l}">Р${l}</span><span class="sc">${x[f]}</span></div>`).join(''):'<p class="kmu">Рейтинг поки порожній. Станьте першим!</p>'}catch(x){const e=$('#klb');if(e&&req==LBREQ)e.innerHTML='<p class="kmu">Не вдалося завантажити рейтинг.</p>'}}
+/* ===== ПОВНОЕКРАННИЙ РЕЖИМ ===== */
+const standalone=()=>matchMedia('(display-mode: standalone),(display-mode: fullscreen)').matches||navigator.standalone===true;
+function enterFS(){if(!matchMedia('(pointer:coarse)').matches||standalone()||document.fullscreenElement)return;const e=document.documentElement,f=e.requestFullscreen||e.webkitRequestFullscreen;if(!f)return;
+try{const p=f.call(e,{navigationUI:'hide'});if(p&&p.then)p.then(()=>screen.orientation&&screen.orientation.lock&&screen.orientation.lock('portrait').catch(()=>{})).catch(()=>{})}catch(x){}}
+function exitFS(){try{if(document.fullscreenElement&&document.exitFullscreen)document.exitFullscreen().catch(()=>{})}catch(x){}}
+function startTest(lv){enterFS();stopMem();clearInterval(tick);LV=lv;DLV=lv;assemble(lv);pos=0;ans=[];RES=[];cur=null;go('test');$('#bar i').style.width='0';$('#tm').textContent='00:00';t0=Date.now();tick=setInterval(()=>$('#tm').textContent=fmt((Date.now()-t0)/1000|0),1000);show()}
+function saveResult(iq,lv){if(!USER)return;const u=USER,s=lv==1?'':'2';u.history=[...u.history,{iq,lvl:lv,ts:Date.now()}].slice(-50);u['lastIQ'+s]=iq;u['attempts'+s]++;u['bestIQ'+s]=Math.max(u['bestIQ'+s],iq);
+const p=enc(u.key),patch={['lastIQ'+s]:iq,['bestIQ'+s]:u['bestIQ'+s],['attempts'+s]:u['attempts'+s],history:u.history};
+const board={username:u.username,bestIQ:u.bestIQ};if(u.bestIQ2)board.bestIQ2=u.bestIQ2;
+api('/users/'+p,'PATCH',patch).then(()=>api('/leaderboard/'+p,'PATCH',board)).catch(()=>toast('Не вдалося зберегти результат у базі даних.'))}
+function toProfile(){closeQ();clearInterval(tick);exitFS();dash()}
+function initNav(){document.querySelectorAll('.rail button').forEach(b=>b.onclick=()=>{const k=b.dataset.nav;if(k=='home')return hub();if(k=='out')return logout();const t=document.querySelector('.'+k);if(t)t.scrollIntoView({behavior:'smooth',block:'center'})});
+setInterval(()=>{const c=$('#kclk');if(c)c.textContent=new Date().toTimeString().slice(0,5)},10000)}
+function initAuthUI(){$('#kaltB').onclick=()=>setMode(KMODE=='in'?'up':'in');
+SS.get=()=>{try{return JSON.parse(localStorage.getItem('kagero_session')||sessionStorage.getItem('kagero_session'))}catch(e){return null}};
+SS.set=v=>{try{SS.del();($('#krem').checked?localStorage:sessionStorage).setItem('kagero_session',JSON.stringify(v))}catch(e){}};
+SS.del=()=>{try{localStorage.removeItem('kagero_session');sessionStorage.removeItem('kagero_session')}catch(e){}};
+try{$('#krem').checked=!sessionStorage.getItem('kagero_session')}catch(e){}}
+/* світлові потоки на екрані входу */
+function aurora(){const cv=$('#aur'),g=cv.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const C_=['56,189,248','99,102,241','168,85,247','251,113,133','255,122,69','125,211,252'];
+const S_=[...Array(18)].map((_,i)=>({c:C_[i%6],y:.04+(i%9)*.115+Math.random()*.06,a:.1+Math.random()*.2,f:Math.random()*6.28,v:.08+Math.random()*.14,t:(Math.random()-.5)*.8,w:.5+Math.random()*1.4}));
+let W=0,H=0,prev=0,drawn=false;
+const frame_=ms=>{requestAnimationFrame(frame_);if(document.body.dataset.s!='auth'){drawn=false;return}if(ms-prev<33||(still&&drawn&&cv.clientWidth==W))return;prev=ms;drawn=true;
+if(cv.clientWidth!=W||cv.clientHeight!=H){W=cv.clientWidth;H=cv.clientHeight;cv.width=W;cv.height=H}
+g.globalCompositeOperation='source-over';g.fillStyle='#04050A';g.fillRect(0,0,W,H);g.globalCompositeOperation='lighter';g.lineCap='round';const t=ms/1000;
+S_.forEach(r=>{const o=Math.sin(t*r.v+r.f),q=Math.cos(t*r.v*.8+r.f*2),y=r.y*H;const gr_=g.createLinearGradient(0,0,W,0),m=.5+o*.3;gr_.addColorStop(0,`rgba(${r.c},0)`);gr_.addColorStop(m,`rgba(${r.c},1)`);gr_.addColorStop(1,`rgba(${r.c},0)`);g.strokeStyle=gr_;
+g.beginPath();g.moveTo(-60,y+o*H*r.a);g.bezierCurveTo(W*.3,y-H*(r.a+q*.1),W*.62,y+H*(r.a+o*.12),W+60,y+H*r.t+q*H*.08);
+[[46,.018],[22,.035],[9,.08],[3,.22],[1,.8]].forEach(([w,al])=>{g.lineWidth=w*r.w;g.globalAlpha=al;g.stroke()});g.globalAlpha=1})};
+requestAnimationFrame(frame_)}
+function initPWA(){try{if(!/^https?:$/.test(location.protocol))return;const l=$('#mf'),h=l.getAttribute('href'),m=JSON.parse(decodeURIComponent(h.slice(h.indexOf(',')+1)));m.start_url=location.href.split('#')[0];m.scope=new URL('./',location.href).href;l.setAttribute('href','data:application/manifest+json,'+encodeURIComponent(JSON.stringify(m)))}catch(e){}}
+async function kInit(){initPWA();initAuthUI();initNav();aurora();if(/iPhone|iPod/.test(navigator.userAgent)&&!standalone())$('#ioshint').hidden=false;
+const eb=$('#keye');eb.innerHTML=EYE;eb.onclick=()=>{const p=$('#kp'),s=p.type=='password';p.type=s?'text':'password';eb.innerHTML=s?EYE0:EYE};
+document.querySelectorAll('.ksw button').forEach(b=>b.onclick=()=>setMode(b.dataset.m));$('#kgo').onclick=submitAuth;[$('#kn'),$('#kp')].forEach(i=>i.onkeydown=e=>{if(e.key=='Enter')submitAuth()});
+$('#klogout').onclick=logout;$('#kiq').onclick=dash;$('#kback').onclick=hub;
+const s=SS.get();if(s&&s.key){try{const u=await api('/users/'+enc(s.key));if(u)return enter(s.key,u);SS.del()}catch(e){}}go('auth')}
+
+kInit();
+</script></body></html>
